@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSoft</title>
+    <link rel="stylesheet" href="../Main page/style.css">
+    <link rel="stylesheet" href="Departments.css">
+    <script src="../Main page/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+    <div id="header"></div>
+    <div class="Departments-container">
+        <h2>TechSoft</h2>
+        <div class="Departments-about-department">
+            <h3>About the Department</h3>
+            <p>Welcome to the Department of TechSoft at Sri Renuga Technical Campus. Our department leads the way in
+                innovation by bridging the gap between software and design, theory and application. We are committed to
+                shaping future-ready professionals who drive technological advancements in computer science, software
+                engineering, and design.<br><br>
+
+                Through a combination of a strong academic foundation, cutting-edge laboratories, research-driven
+                learning, and strong industry collaborations, TechSoft equips students with the knowledge and skills to
+                excel in areas such as software development, system design, cloud computing, artificial intelligence,
+                user experience design, and data analytics.<br><br>
+            </p>
+            <i>Step into TechSoft — where creativity meets technology, and innovation begins.</i>
+        </div>
+
+        <div class="Departments-titles">
+            <ul>
+                <li><a href="#TechSoftsrtc"><i class="fas fa-graduation-cap"></i> Why TechSoft @ SRTC</a></li>
+                <li><a href="#Vision"><i class="fas fa-eye"></i> Vision</a></li>
+                <li><a href="#Mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+                <li><a href="#Benefits"><i class="fas fa-gift"></i> Benefits</a></li>
+                <li><a href="#Faculty Details"><i class="fas fa-users"></i> Faculty Details</a></li>
+
+                <li>
+                    <a><i class="fas fa-book-open"></i> Courses Under TechSoft</a>
+                    <ul>
+                        <li>
+                            <a href="#becsd"><i class="fas fa-microchip"></i> B.E. Computer Science and Design</a>
+                        </li>
+                        <li>
+                            <a href="#becst"><i class="fas fa-microchip"></i> B.E. Computer Science and Technology</a>
+                        </li>
+                        <li>
+                            <a href="#mese"><i class="fas fa-microchip"></i> M.E. Software Engineering</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="#labfacilities"><i class="fas fa-flask"></i> Lab Facilities</a></li>
+                <li><a href="#hod"><i class="fas fa-user-tie"></i> HoD's Message</a></li>
+            </ul>
+        </div>
+        <div class="why-Departments-at-SRTC">
+            <h3 id="TechSoftsrtc">Why TechSoft @ SRTC?</h3>
+            <ul>
+                <li>Led by a team of highly qualified faculty with expertise in Computer Science and Design, Computer
+                    Science Technology, and Software Engineering.</li>
+                <li>Features state-of-the-art laboratories equipped with modern software development tools, design
+                    studios, cloud platforms, and testing environments.</li>
+                <li>Houses industry-collaborated R&D labs specializing in Software Engineering, User-Centric Design,
+                    Data Structures, Algorithms, and Emerging Technologies.</li>
+                <li>Offers a vibrant ecosystem of technical clubs, including the Coding Club, Software Development Club,
+                    Design Innovation Club, TechTalk Forum, Algorithm & Data Structures Club, and Hackathon Club that
+                    promote peer learning and innovation.</li>
+                <li>Provides exclusive GATE (CS/IT) coaching and career-focused training for software development
+                    certifications and higher studies.</li>
+                <li>Regularly conducts guest lectures, workshops, and hackathons with industry leaders and academic
+                    experts in software engineering and design.</li>
+                <li>Strong emphasis on project-based learning, encouraging students to develop practical software
+                    solutions, product designs, and technology-driven innovations.</li>
+                <li>Facilitates internships and industrial visits through partnerships with leading IT companies, design
+                    agencies, software firms, and tech startups.</li>
+                <li>Active participation in national and international software development competitions, design
+                    challenges, and innovation contests with notable student achievements.</li>
+                <li>Focuses on holistic development, offering opportunities in leadership, entrepreneurship, and
+                    community engagement within the software and design domains.</li>
+            </ul>
+        </div>
+
+        <div class="Departments-vision">
+            <h3 id="Vision">Vision</h3>
+            <p>At TechSoft, we are committed to nurturing proficient Computer Science and Design, Computer Science
+                Technology, and Software Engineering professionals who excel in research, software development, and
+                innovative product design. Our graduates embody strong ethical values, social responsibility, and
+                entrepreneurial spirit to lead in the evolving global technology landscape.</p>
+        </div>
+
+        <div class="Departments-mission">
+            <h3 id="Mission">Mission</h3>
+            <ul>
+                <li>Creating a dynamic academic environment that fosters technical excellence, creativity, and advanced
+                    problem-solving skills in computer science and software engineering disciplines.</li>
+                <li>Equipping learners with industry-relevant expertise through Centres of Excellence focused on
+                    Software Engineering, UX/UI Design, Emerging Technologies, and System Development.</li>
+                <li>Encouraging innovative thinking and project-based learning to solve real-world challenges and
+                    nurture entrepreneurial leaders in the software and design industries.</li>
+            </ul>
+        </div>
+
+        <div class="Departments-benifits">
+            <h3 id="Benefits">Benifits</h3>
+            <ol>
+                <li>Hands-on Project Experience through Software Development, System Design, and User Experience Modules
+                </li>
+                <li>Specialized Training in Software Engineering, Design Thinking, and Modern Programming Paradigms</li>
+                <li>Excellent Placement Opportunities in IT Firms, Software Companies, and Design Consultancies</li>
+                <li>Dedicated Support for Careers in Software Development, Product Design, System Architecture, and
+                    Technical Leadership</li>
+                <li>Pathways to Advanced Studies and Research in Premier Technology and Design Institutes</li>
+                <li>Direct Exposure to Innovation, Startups, and Collaborative Research in Software and Design Fields
+                </li>
+            </ol>
+        </div>
+
+        <div class="Departments-faculty-table">
+            <h3 id="Faculty Details">Faculty Details</h3>
+            <div class="Departments-faculty-table-search-box">
+                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search by any field...">
+            </div>
+            <table class="Departments-faculty-table" id="facultyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
+                        <th>Expertise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>Ms. Priya R</td>
+                        <td>HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Web Technologies</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Ms. Sangeetha M</td>
+                        <td>Asst. HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Web Technologies</td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td>Mr. Vignesh S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Web Technologies</td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td>Ms. Nithya L</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Computer Graphics</td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td>Mr. Rahul N</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Computer Graphics</td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td>Mr. Vijay T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Computer Graphics</td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td>Ms. Sandhiya T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>UX/UI Design</td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td>Mr. Abhishek M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>UX/UI Design</td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td>Ms. Keerthana R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>UX/UI Design</td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td>Ms. Anjali T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>UX/UI Design</td>
+                    </tr>
+                    <tr>
+                        <td>11.</td>
+                        <td>Mr. Gopal S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Human-Computer Interaction</td>
+                    </tr>
+                    <tr>
+                        <td>12.</td>
+                        <td>Mr. Suresh B</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Human-Computer Interaction</td>
+                    </tr>
+                    <tr>
+                        <td>13.</td>
+                        <td>Ms. Vidhya T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Virtual &amp; Augmented Reality</td>
+                    </tr>
+                    <tr>
+                        <td>14.</td>
+                        <td>Mr. Raghunandan V</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Virtual &amp; Augmented Reality</td>
+                    </tr>
+                    <tr>
+                        <td>15.</td>
+                        <td>Mr. Pradeep K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>DevOps</td>
+                    </tr>
+                    <tr>
+                        <td>16.</td>
+                        <td>Ms. Shruthi L</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>DevOps</td>
+                    </tr>
+                    <tr>
+                        <td>17.</td>
+                        <td>Ms. Roshini B</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Software Testing</td>
+                    </tr>
+                    <tr>
+                        <td>18.</td>
+                        <td>Ms. Sneha R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Software Testing</td>
+                    </tr>
+                    <tr>
+                        <td>19.</td>
+                        <td>Ms. Srinithi</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Agile Development</td>
+                    </tr>
+                    <tr>
+                        <td>20.</td>
+                        <td>Mr. Akash</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Agile Development</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="Departments-CE-Titles">
+            <h2 id="becsd">B.E. Computer Science and Design</h2>
+            <ul>
+                <li><a href="#becsdsrtc"><i class="fas fa-graduation-cap"></i> Why B.E. CSD in TechSoft @ SRTC</a></li>
+                <li><a href="#becsdpeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives (PEOs)</a>
+                </li>
+                <li><a href="#becsdpos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#becsdpsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#becsdcourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="becsdpeos">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Career Success:</strong> Graduates will build successful careers in computer science,
+                    software development, UI/UX design, system analysis, and related fields in industry, academia, or
+                    entrepreneurship.</li>
+                <li><strong>Teamwork and Problem Solving:</strong> Graduates will demonstrate the ability to work
+                    effectively as individuals and as part of multidisciplinary teams to address complex computing and
+                    design challenges.</li>
+                <li><strong>Lifelong Learning and Ethics:</strong> Graduates will pursue lifelong learning, professional
+                    growth, and uphold strong ethical values in their careers and communities.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-POs">
+            <h3 id="becsdpos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Computing Knowledge:</strong> Apply knowledge of mathematics, computer science, and design
+                    fundamentals to solve complex problems involving software development and human-centered design.
+                </li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, research literature, and analyze complex
+                    computing and design problems, reaching substantiated conclusions using principles of computing and
+                    creativity.</li>
+                <li><strong>Design/Development of Solutions:</strong> Design, develop, and evaluate software systems and
+                    user interfaces that meet functional, aesthetic, and societal needs.</li>
+                <li><strong>Conduct Investigations:</strong> Use research-based knowledge and experimental methods to
+                    analyze data, evaluate usability, and validate design decisions.</li>
+                <li><strong>Modern Tool Usage:</strong> Select and apply appropriate software development tools, design
+                    software, and modern technologies for computer science and design projects, understanding their
+                    limitations.</li>
+                <li><strong>Engineer and Society:</strong> Assess societal, health, safety, legal, and cultural aspects
+                    related to computer science and design solutions, with ethical responsibility.</li>
+                <li><strong>Environment and Sustainability:</strong> Understand the environmental impact of computing
+                    and design practices, advocating sustainable development.</li>
+                <li><strong>Ethics:</strong> Uphold professional ethics, integrity, and social responsibility in all
+                    computing and design endeavors.</li>
+                <li><strong>Individual and Team Work:</strong> Function effectively as an individual and as a member or
+                    leader in diverse multidisciplinary teams.</li>
+                <li><strong>Communication:</strong> Communicate complex technical and design information effectively
+                    through reports, presentations, and documentation for varied audiences.</li>
+                <li><strong>Project Management and Finance:</strong> Demonstrate knowledge of project management and
+                    financial principles to plan, execute, and manage computing and design projects.</li>
+                <li><strong>Lifelong Learning:</strong> Recognize the need for, and engage in, independent and lifelong
+                    learning to stay current with evolving technologies and design practices.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-PSOs">
+            <h3 id="becsdpsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Software Development and System Design:</strong> Apply software engineering and system
+                    design principles to develop efficient, scalable, and user-friendly computer applications.</li>
+                <li><strong>Human-Centered Design and Visualization:</strong> Utilize design thinking, user experience
+                    methodologies, and visualization tools to create innovative and accessible digital interfaces and
+                    products.</li>
+                <li><strong>Ethical and Societal Impact:</strong> Develop computing and design solutions that are
+                    ethical, sustainable, and address societal challenges responsibly.</li>
+            </ol>
+        </div>
+
+
+        <div class="Departments-CE-Titles">
+            <h2 id="becst">B.E. Computer Science and Technology</h2>
+            <ul>
+                <li><a href="#becstsrtc"><i class="fas fa-graduation-cap"></i> Why B.E. CST in TechSoft @ SRTC</a></li>
+                <li><a href="#becstpeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives
+                        (PEOs)</a>
+                </li>
+                <li><a href="#becstpos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#becstpsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#becstcourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="becstpeos">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Advanced Career Preparation:</strong> Equip graduates for successful careers or research in
+                    computer science, software development, networking, and emerging technology sectors.</li>
+                <li><strong>Leadership and Collaboration:</strong> Enable graduates to work effectively as individuals
+                    and as part of multidisciplinary teams to solve complex computing, industrial, and societal
+                    challenges using advanced technologies.</li>
+                <li><strong>Lifelong Learning and Ethics:</strong> Foster continuous learning, innovation, and adherence
+                    to strong ethical standards to adapt and lead in rapidly evolving technological environments.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-POs">
+            <h3 id="becstpos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Engineering Knowledge:</strong> Apply advanced mathematics, computing fundamentals, and
+                    engineering principles to solve complex problems in computer science and technology.</li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze complex computing challenges
+                    using contemporary and innovative approaches.</li>
+                <li><strong>System Design and Development:</strong> Design and develop software, networked systems, and
+                    computing solutions that meet functional, safety, and societal requirements.</li>
+                <li><strong>Research and Data Interpretation:</strong> Utilize research-based knowledge, design
+                    experiments, analyze and interpret data to provide meaningful solutions for real-world computing
+                    problems.</li>
+                <li><strong>Modern Tool Usage:</strong> Select and apply state-of-the-art software development tools,
+                    platforms, and techniques for the analysis, simulation, and implementation of computing systems.
+                </li>
+                <li><strong>Society, Health & Safety:</strong> Evaluate societal, health, safety, legal, and cultural
+                    implications of computing solutions and act responsibly.</li>
+                <li><strong>Environment and Sustainability:</strong> Assess environmental impacts of computing
+                    technologies and advocate sustainable development practices.</li>
+                <li><strong>Ethics:</strong> Uphold professional ethics and integrity while practicing and innovating in
+                    computer science and technology domains.</li>
+                <li><strong>Teamwork and Leadership:</strong> Collaborate effectively with diverse teams, demonstrate
+                    leadership, and manage projects involving complex and interdisciplinary technologies.</li>
+                <li><strong>Communication:</strong> Communicate technical knowledge clearly and effectively through
+                    reports, presentations, and documentation for diverse audiences.</li>
+                <li><strong>Project and Financial Management:</strong> Apply engineering and management principles to
+                    plan, lead, and execute computing projects efficiently.</li>
+                <li><strong>Lifelong Learning:</strong> Engage in self-directed learning and adapt to evolving computing
+                    technologies and contemporary challenges.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-PSOs">
+            <h3 id="becstpsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Software and System Development:</strong> Design, develop, and deploy software systems,
+                    applications, and services using modern programming paradigms and tools.</li>
+                <li><strong>Network and Security Expertise:</strong> Apply knowledge of networking, cybersecurity, and
+                    cloud computing to create secure and scalable computing solutions.</li>
+                <li><strong>Sustainable and Ethical Innovation:</strong> Develop ethical, sustainable, and socially
+                    responsible computing technologies addressing real-world challenges.</li>
+            </ol>
+        </div>
+
+
+        <div class="Departments-CE-Titles">
+            <h2 id="mese">M.E Software Engineering</h2>
+            <ul>
+                <li><a href="#mecsesrtc"><i class="fas fa-graduation-cap"></i> Why M.E. CSE in TechSoft @ SRTC</a></li>
+                <li><a href="#mesepeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives
+                        (PEOs)</a>
+                </li>
+                <li><a href="#mesepos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#mesepsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#mesecourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="mese">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Advanced Career Preparation:</strong> Equip graduates for successful careers or research in
+                    advanced software engineering, software development, system architecture, and emerging technology
+                    sectors.</li>
+                <li><strong>Leadership and Collaboration:</strong> Enable graduates to work effectively as individuals
+                    and in multidisciplinary teams to solve complex software, industrial, and societal challenges using
+                    advanced computing technologies.</li>
+                <li><strong>Lifelong Learning and Ethics:</strong> Foster continuous learning, innovation, and strong
+                    ethical standards to adapt and lead in rapidly evolving software engineering environments.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-POs">
+            <h3 id="mesepos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Engineering Knowledge:</strong> Apply advanced mathematics, computer science fundamentals,
+                    and engineering principles to solve complex problems in software engineering and system development.
+                </li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze complex software engineering
+                    problems using contemporary and innovative approaches.</li>
+                <li><strong>System Design and Development:</strong> Design, develop, and deploy complex software systems
+                    and applications that meet specified functional, security, and societal requirements.</li>
+                <li><strong>Research and Data Interpretation:</strong> Utilize research-based knowledge and experimental
+                    techniques to analyze data, validate models, and draw conclusions to address real-world problems in
+                    software engineering.</li>
+                <li><strong>Modern Tool Usage:</strong> Select and apply state-of-the-art software development tools,
+                    frameworks, and methods for analysis, design, testing, and maintenance of software systems.</li>
+                <li><strong>Engineer and Society:</strong> Evaluate societal, legal, ethical, health, and cultural
+                    implications of software engineering solutions, acting responsibly.</li>
+                <li><strong>Environment and Sustainability:</strong> Assess environmental impacts associated with
+                    software systems and promote sustainable computing practices.</li>
+                <li><strong>Ethics:</strong> Uphold strong ethical and professional values while practicing and
+                    innovating in software engineering.</li>
+                <li><strong>Teamwork and Leadership:</strong> Collaborate effectively with diverse teams, demonstrate
+                    leadership, and manage complex software projects involving interdisciplinary expertise.</li>
+                <li><strong>Communication:</strong> Communicate technical knowledge and project outcomes clearly and
+                    effectively through reports, research publications, and presentations for varied stakeholders.</li>
+                <li><strong>Project and Financial Management:</strong> Apply engineering and management principles to
+                    plan, lead, and execute software engineering projects efficiently.</li>
+                <li><strong>Lifelong Learning:</strong> Engage in self-directed learning and adapt to evolving
+                    technologies and contemporary challenges in software engineering.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-PSOs">
+            <h3 id="mesepsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Software System Design and Implementation:</strong> Analyze, design, and implement scalable,
+                    reliable, and secure software solutions using modern architecture and design principles.</li>
+                <li><strong>Emerging Technology Integration:</strong> Apply knowledge of software engineering with
+                    emerging technologies such as AI, machine learning, cloud computing, and cybersecurity to develop
+                    innovative and effective solutions.</li>
+                <li><strong>Sustainable and Ethical Software Engineering:</strong> Develop software solutions addressing
+                    societal and environmental challenges while adhering to ethical practices and sustainability
+                    principles.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-lab-facilities">
+            <h3 id="labfacilities">Lab Facilities</h3>
+            <section>
+                <ul>
+                    <li>AI & ML Lab</li>
+                    <li>Deep Learning Lab</li>
+                </ul>
+                <p><strong>Shared With:</strong> Tech Sphere</p>
+            </section>
+        </div>
+
+        <div class="Departments-hod-message">
+            <h3 id="hod">HoD's Message</h3>
+            <h4>Welcome to the Department of AITech at Sri Renuga Technical Campus</h4>
+
+            <p>In today's rapidly evolving digital era, Artificial Intelligence is transforming every aspect of our
+                lives – from healthcare to automation, from business intelligence to smart cities. At AI World, we are
+                committed to nurturing the next generation of AI professionals, innovators, and researchers who can lead
+                this revolution with knowledge, integrity, and purpose.</p>
+
+            <p>Our department offers a dynamic curriculum designed to bridge theory and practice, blending core AI
+                concepts with the latest trends in Machine Learning, Deep Learning, Data Science, and Intelligent
+                Systems. With a team of highly qualified faculty, well-equipped labs, and industry collaborations, we
+                provide students with the skills and mindset to solve real-world challenges using cutting-edge
+                technology.</p>
+
+            <p>We also encourage innovation and interdisciplinary research, and we support our students through
+                internships, workshops, coding marathons, and AI-centric projects that sharpen both technical and
+                problem-solving skills.</p>
+
+            <p>As the Head of the Department, I invite passionate learners to join us on this exciting journey. Let us
+                together build a smarter future powered by AI.</p>
+
+            <p class="signature">Warm regards,<br>
+                Ms. Indira T<br>
+                Head of the Department<br>
+                AITech<br>
+                Sri Renuga Technical Campus</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

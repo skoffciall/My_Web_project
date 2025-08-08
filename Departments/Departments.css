@@ -1,0 +1,1301 @@
+/*Faculty Details common for All page*/
+.Departments-faculty-table {
+    overflow-x: auto;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1a1a1a;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.Departments-faculty-table h3 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Departments-faculty-table-search-box {
+    margin: 32px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.Departments-faculty-table-search-box input {
+    padding: 14px 24px;
+    width: 100%;
+    max-width: 700px;
+    border: none;
+    border-radius: 50px;
+    background-color: #f5f7fa;
+    font-size: 16px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.Departments-faculty-table-search-box input:focus {
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2),
+        inset 0 1px 3px rgba(0, 0, 0, 0.05),
+        0 4px 20px -4px rgba(99, 102, 241, 0.15);
+    outline: none;
+}
+
+table.Departments-faculty-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+table.Departments-faculty-table th,
+table.Departments-faculty-table td {
+    padding: 18px 28px;
+    text-align: left;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+    border-radius: 4px;
+}
+
+table.Departments-faculty-table th {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(8px);
+}
+
+table.Departments-faculty-table tr:not(:last-child) td {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+table.Departments-faculty-table tr {
+    transition: all 0.25s ease;
+}
+
+table.Departments-faculty-table tr:hover {
+    background: #eaf6ff;
+    transform: translateX(6px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.07);
+    color: #007acc;
+}
+
+.Departments-faculty-table::-webkit-scrollbar {
+    height: 8px;
+    background: transparent;
+}
+
+.Departments-faculty-table::-webkit-scrollbar-thumb {
+    background: rgba(18, 19, 90, 0.4);
+    border-radius: 4px;
+}
+
+.Departments-faculty-table::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.6);
+}
+
+
+/* Departments Container */
+.Departments-container {
+    width: 100%;
+    max-width: auto;
+    margin-bottom: 20px;
+    padding-left: 140px;
+    padding-right: 140px;
+    box-sizing: border-box;
+    gap: 20px;
+    justify-content: center;
+}
+
+.Departments-container h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 60px;
+    color: #ffffff;
+    text-align: center;
+    background-color: #b817a5;
+    border-radius: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.Departments-about-department {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px 50px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.7;
+    color: #2d3436;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Departments-about-department h3 {
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    font-family: "Merriweather", Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+    color: #1e3799;
+    position: relative;
+}
+
+.Departments-about-department h3::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #38ada9;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.Departments-about-department p {
+    font-size: 20px;
+    padding: 0 20px;
+    text-align: justify;
+}
+
+.Departments-about-department i {
+    display: block;
+    font-size: 18px;
+    text-align: right;
+    color: #555;
+    margin-top: 15px;
+}
+
+
+.Departments-titles {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    color: #2d3436;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Departments-titles ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.Departments-titles li {
+    margin-bottom: 4px;
+}
+
+.Departments-titles a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #222;
+    padding: 10px 16px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.Departments-titles a i {
+    color: #007acc;
+    min-width: 20px;
+}
+
+.Departments-titles a:hover {
+    background: #eaf6ff;
+    transform: translateX(4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.07);
+    color: #007acc;
+}
+
+.Departments-titles ul ul {
+    margin-left: 60px;
+    margin-top: 2px;
+}
+
+/* Section Wrapper */
+.why-Departments-at-SRTC,
+.Departments-vision,
+.Departments-mission,
+.Departments-benifits {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    margin: 25px auto;
+    max-width: 1000px;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 6px solid #2563eb;
+}
+
+.why-Departments-at-SRTC:hover,
+.Departments-vision:hover,
+.Departments-mission:hover,
+.Departments-benifits:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Section Titles */
+.why-Departments-at-SRTC h3,
+.Departments-vision h3,
+.Departments-mission h3,
+.Departments-benifits h3 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 18px;
+    text-align: center;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.why-Departments-at-SRTC h3::after,
+.Departments-vision h3::after,
+.Departments-mission h3::after,
+.Departments-benifits h3::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #fbbf24;
+    margin: 10px auto 0;
+    border-radius: 3px;
+}
+
+/* Lists Styling */
+.why-Departments-at-SRTC ul li,
+.Departments-mission ul li,
+.Departments-benifits ol li {
+    background: #f9fafb;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    position: relative;
+    padding-left: 35px;
+    font-size: 15px;
+    color: #374151;
+    transition: background 0.3s ease;
+}
+
+.why-Departments-at-SRTC ul li:hover,
+.Departments-mission ul li:hover,
+.Departments-benifits ol li:hover {
+    background: #e0f2fe;
+}
+
+/* Custom Icon */
+.why-Departments-at-SRTC ul li::before,
+.Departments-mission ul li::before,
+.Departments-benifits ol li::before {
+    content: "✔";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #22c55e;
+    font-weight: bold;
+}
+
+/* Paragraph Style */
+.Departments-vision p {
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.8;
+    text-align: center;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Numbered List */
+.Departments-benifits ol {
+    padding-left: 20px;
+}
+
+.Departments-benifits ol li {
+    list-style: none;
+}
+
+
+
+/*Course Heading*/
+
+/* ===== Banner Container ===== */
+.banner-img {
+    position: relative;
+    width: 100%;
+    max-height: 350px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Banner Image ===== */
+.banner-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    filter: brightness(75%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.banner-img:hover img {
+    transform: scale(1.03);
+}
+
+/* ===== Banner Title ===== */
+.banner-img h2 {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
+    padding: 12px 36px;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    overflow: hidden;
+    animation: fadeSlideUp 0.8s ease-out;
+}
+
+/* ===== Shine Effect ===== */
+.banner-img h2::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shine 3s infinite;
+}
+
+/* ===== Decorative Lines ===== */
+.banner-img h2::before,
+.banner-img h2 span::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.6);
+    transform: translateY(-50%);
+}
+
+.banner-img h2::before {
+    left: -50px;
+}
+
+.banner-img h2 span::after {
+    right: -50px;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+
+    50% {
+        left: 100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .banner-img {
+        max-height: 250px;
+    }
+
+    .banner-img h2 {
+        font-size: 22px;
+        padding: 8px 18px;
+    }
+
+    .banner-img h2::before,
+    .banner-img h2 span::after {
+        width: 20px;
+        left: -30px;
+        right: -30px;
+    }
+}
+
+
+
+/* Lab Facilities Section */
+.labs-section {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.labs-title {
+    font-size: 32px;
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.labs-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #facc15;
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+.labs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.lab-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 25px 20px;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.lab-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.lab-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #facc15;
+}
+
+.lab-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.lab-card ul li {
+    text-align: left;
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.lab-card ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #22c55e;
+}
+
+.lab-btn {
+    background: #facc15;
+    color: #1e293b;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.lab-btn:hover {
+    background: #eab308;
+}
+
+.shared-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.shared-card p {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 8px;
+    color: #fff;
+}
+
+
+/* HoD Message Section */
+.Departments-hod-message {
+    background: #ffffff;
+    border-left: 6px solid #2563eb;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    font-family: "Poppins", sans-serif;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.Departments-hod-message:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.Departments-hod-message h3 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.Departments-hod-message h4 {
+    font-size: 22px;
+    color: #2563eb;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.Departments-hod-message h4::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: #facc15;
+    margin: 8px auto 0;
+    border-radius: 4px;
+}
+
+.Departments-hod-message p {
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.Departments-hod-message .signature {
+    text-align: right;
+    font-style: italic;
+    font-weight: 500;
+    color: #1e3a8a;
+    margin-top: 20px;
+    border-top: 1px dashed #d1d5db;
+    padding-top: 12px;
+}
+
+/* Decorative quotation mark */
+.Departments-hod-message::before {
+    content: "“";
+    font-size: 80px;
+    color: rgba(37, 99, 235, 0.1);
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: serif;
+}
+
+
+/*Programme details start*/
+
+.programme-section {
+    background: linear-gradient(to bottom, #fde047, #facc15);
+    padding: 60px 20px;
+    font-family: "Poppins", sans-serif;
+    text-align: justify;
+}
+
+.programme-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    color: #1e293b;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.programme-title::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #1e293b;
+    margin: 10px auto 0;
+    border-radius: 6px;
+}
+
+.programme-accordion {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Accordion Item */
+.accordion-item {
+    background: #ffffff;
+    margin-bottom: 14px;
+    border: 1px solid #fbbf24;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.accordion-header {
+    font-weight: 700;
+    font-size: 18px;
+    color: #1d4ed8;
+    padding: 18px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    transition: background 0.3s ease;
+}
+
+.accordion-header:hover {
+    background: linear-gradient(to right, #fff, #fef9c3);
+}
+
+/* Arrow Icon */
+.accordion-header::after {
+    content: "▶";
+    font-size: 18px;
+    color: #1d4ed8;
+    transition: transform 0.3s ease;
+}
+
+.accordion-item.active .accordion-header::after {
+    content: "▼";
+    transform: rotate(0);
+}
+
+/* Content with smooth slide */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.6;
+    background: #fff;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    border-top: 1px solid #fbbf24;
+}
+
+.accordion-item.active .accordion-content {
+    padding: 18px 20px;
+    max-height: 600px;
+}
+
+/*Programme details end*/
+
+
+/*Programme Scope start*/
+
+.Departments-Programme-scope {
+    background-color: #fff;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    text-align: justify;
+}
+
+.programme-scope-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.text-section {
+    flex: 1;
+}
+
+.text-section h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.text-section h3::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #ffc107;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.text-section p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.text-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.text-section ul li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 12px;
+    color: #555;
+    font-size: 15px;
+}
+
+.text-section ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #ffc107;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.image-section {
+    flex: 0.8;
+    text-align: center;
+}
+
+.image-section img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/*Programme Scope end*/
+
+
+/*Learning Scope Start*/
+
+.learning-scope {
+    background-color: #fff;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: 'Inter', sans-serif;
+    text-align: justify;
+}
+
+.learning-scope-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.image-section {
+    flex: 1;
+}
+
+.image-section img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.text-section {
+    flex: 1.2;
+}
+
+.text-section h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.text-section h3::after {
+    content: '';
+    display: block;
+    width: 90px;
+    height: 4px;
+    background-color: #ffc107;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.text-section p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.text-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.text-section ul li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 12px;
+    color: #555;
+    font-size: 15px;
+}
+
+.text-section ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #ffc107;
+    font-size: 20px;
+}
+
+/*Learning Scope end*/
+
+
+
+/*Why Choose Courses Start*/
+
+.Departments-CE-Choose {
+    background-color: #fff;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: 'Inter', sans-serif;
+    text-align: justify;
+}
+
+.choose-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.text-section {
+    flex: 1;
+}
+
+.text-section h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.text-section h3::after {
+    content: '';
+    display: block;
+    width: 90px;
+    height: 4px;
+    background-color: #ffc107;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.text-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.text-section ul li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 14px;
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.text-section ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #ffc107;
+    font-weight: bold;
+}
+
+/*Why Choose Courses end*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Courses offered page*/
+/* ===== Courses Offered Page ===== */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to right, #f8fafc, #e3f2fd);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Container ===== */
+.courses-offered-container {
+    max-width: auto;
+    margin: 60px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.courses-offered-container h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #1e293b;
+    text-align: center;
+    position: relative;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #852c2c, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.courses-offered-container h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #852c2c, #d97706);
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+
+/* ===== Images Layout ===== */
+.courses-offered-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ===== Individual Image ===== */
+.courses-offered-images img {
+    size: 20px;
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 4px solid #ffffff;
+}
+
+/* ===== Hover Effect ===== */
+.courses-offered-images img:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .courses-offered-images img {
+        width: 90%;
+        height: auto;
+    }
+}
+
+
+/* ---------------------------------------------------
+ * Global Media Queries for all sections
+ * ---------------------------------------------------*/
+
+/* Large Screens (1201px and up) */
+@media (min-width: 1201px) {
+    .Departments-container {
+        padding-left: 200px;
+        padding-right: 200px;
+    }
+
+    .Departments-faculty-table h3 {
+        font-size: 36px;
+    }
+
+    .banner-img h2 {
+        font-size: 40px;
+    }
+
+    .labs-title {
+        font-size: 38px;
+    }
+
+    .Departments-hod-message h3 {
+        font-size: 36px;
+    }
+
+    .programme-title {
+        font-size: 40px;
+    }
+}
+
+/* Tablets and Desktops (769px to 1200px) */
+@media (min-width: 769px) and (max-width: 1200px) {
+    .Departments-container {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .Departments-about-department,
+    .Departments-titles,
+    .why-Departments-at-SRTC,
+    .Departments-vision,
+    .Departments-mission,
+    .Departments-benifits,
+    .Departments-hod-message,
+    .Departments-Programme-scope,
+    .learning-scope,
+    .Departments-CE-Choose {
+        padding: 25px;
+    }
+
+    .Departments-about-department p {
+        font-size: 18px;
+    }
+
+    .Departments-titles ul ul {
+        margin-left: 30px;
+    }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+
+    /* Main Department Container */
+    .Departments-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .Departments-container h2 {
+        font-size: 28px;
+        padding: 15px;
+        margin-bottom: 40px;
+    }
+
+    /* All Card Sections */
+    .Departments-about-department,
+    .Departments-titles,
+    .why-Departments-at-SRTC,
+    .Departments-vision,
+    .Departments-mission,
+    .Departments-benifits,
+    .Departments-hod-message,
+    .Departments-Programme-scope,
+    .learning-scope,
+    .Departments-CE-Choose {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    /* Headers and Titles */
+    .Departments-faculty-table h3,
+    .Departments-about-department h3,
+    .why-Departments-at-SRTC h3,
+    .Departments-vision h3,
+    .Departments-mission h3,
+    .Departments-benifits h3,
+    .labs-title,
+    .Departments-hod-message h3,
+    .Departments-Programme-scope h3,
+    .learning-scope h3,
+    .Departments-CE-Choose h3 {
+        font-size: 22px;
+    }
+
+    .Departments-hod-message h4 {
+        font-size: 18px;
+    }
+
+    /* Text and List Items */
+    .Departments-about-department p,
+    .Departments-hod-message p,
+    .Departments-Programme-scope p,
+    .learning-scope p,
+    .Departments-CE-Choose ul li {
+        font-size: 16px;
+        text-align: left;
+    }
+
+    /* Flex-based Sections (Programme Scope, etc.) */
+    .programme-scope-content,
+    .learning-scope-container,
+    .choose-container {
+        flex-direction: column;
+    }
+
+    .image-section {
+        flex: 1;
+        /* Reset flex to take up full width */
+    }
+
+    /* Programme Accordion */
+    .programme-title {
+        font-size: 28px;
+    }
+
+    .accordion-header {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .accordion-content {
+        font-size: 15px;
+    }
+
+    /* Courses Offered */
+    .courses-offered-container h2 {
+        font-size: 1.8rem;
+    }
+
+    .courses-offered-images {
+        gap: 20px;
+    }
+}
+
+/* Small mobile phones (max-width: 480px) */
+@media (max-width: 480px) {
+
+    /* General Padding and Margins */
+    .Departments-faculty-table,
+    .Departments-container {
+        padding: 0 10px;
+    }
+
+    .Departments-faculty-table-search-box {
+        margin: 20px 0;
+    }
+
+    /* Headers and Titles */
+    .Departments-container h2 {
+        font-size: 24px;
+        padding: 10px;
+        margin-bottom: 25px;
+    }
+
+    .Departments-faculty-table h3,
+    .Departments-about-department h3,
+    .why-Departments-at-SRTC h3,
+    .Departments-vision h3,
+    .Departments-mission h3,
+    .Departments-benifits h3,
+    .labs-title,
+    .Departments-hod-message h3,
+    .Departments-Programme-scope h3,
+    .learning-scope h3,
+    .Departments-CE-Choose h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .Departments-hod-message h4 {
+        font-size: 16px;
+    }
+
+    /* Table Adjustments */
+    table.Departments-faculty-table th,
+    table.Departments-faculty-table td {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    /* Text and List Items */
+    .Departments-about-department p,
+    .Departments-hod-message p,
+    .Departments-Programme-scope p,
+    .learning-scope p,
+    .Departments-CE-Choose ul li {
+        font-size: 14px;
+    }
+
+    .Departments-titles ul ul {
+        margin-left: 20px;
+    }
+
+    /* Banner Adjustments */
+    .banner-img h2 {
+        font-size: 20px;
+        padding: 6px 12px;
+        bottom: 15px;
+    }
+
+    .banner-img h2::before,
+    .banner-img h2 span::after {
+        display: none;
+        /* Hide decorative lines on small screens */
+    }
+}

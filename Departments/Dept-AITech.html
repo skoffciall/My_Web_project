@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITech</title>
+    <link rel="stylesheet" href="../Main page/style.css">
+    <link rel="stylesheet" href="Departments.css">
+    <script src="../Main page/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+    <div id="header"></div>
+    <div class="Departments-container">
+        <h2>AITech</h2>
+        <div class="Departments-about-department">
+            <h3>About the Department</h3>
+            <p>Welcome to the Department of AITech at Sri Renuga Technical Campus. Our department is a pioneer in
+                fostering innovation at the intersection of hardware and software, blending theory with practical
+                application. We are dedicated to nurturing future-ready engineers who spearhead technological
+                breakthroughs in communication and electronics.<br><br>
+
+                With a robust academic curriculum, state-of-the-art laboratories, research-focused learning, and
+                strategic industry partnerships, AITech equips its students with the expertise and hands-on skills
+                essential to excel in areas such as wireless communication, embedded systems, VLSI design, Internet of
+                Things (IoT), and AI-driven electronics.<br><br>
+            </p>
+            <i>Join AITech — where technology meets creativity and innovation takes flight.</i>
+        </div>
+
+        <div class="Departments-titles">
+            <ul>
+                <li><a href="#AITechsrtc"><i class="fas fa-graduation-cap"></i> Why AITech @ SRTC</a></li>
+                <li><a href="#Vision"><i class="fas fa-eye"></i> Vision</a></li>
+                <li><a href="#Mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+                <li><a href="#Benefits"><i class="fas fa-gift"></i> Benefits</a></li>
+                <li><a href="#Faculty Details"><i class="fas fa-users"></i> Faculty Details</a></li>
+
+                <li>
+                    <a><i class="fas fa-book-open"></i> Courses Under AITech</a>
+                    <ul>
+                        <li>
+                            <a href="#btechaids"><i class="fas fa-microchip"></i> B.Tech Artificial Intalligence and
+                                Data Science</a>
+                        </li>
+                        <li>
+                            <a href="#beaiml"><i class="fas fa-microchip"></i> B.E. Artificial Intalligence and Machine
+                                Learning</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="#labfacilities"><i class="fas fa-flask"></i> Lab Facilities</a></li>
+                <li><a href="#hod"><i class="fas fa-user-tie"></i> HoD's Message</a></li>
+            </ul>
+        </div>
+        <div class="why-Departments-at-SRTC">
+            <h3 id="AITechsrtc">Why AITech @ SRTC?</h3>
+            <ul>
+                <li>Led by a distinguished faculty team specializing in Artificial Intelligence, Data Science, and
+                    Machine Learning, alongside expertise in modern Computer Science domains.</li>
+                <li>Features advanced laboratories equipped with the latest software, high-performance computing
+                    clusters, and data analytics platforms for practical AI/ML experimentation.</li>
+                <li>Houses industry-collaborated R&D labs focusing on Data Analytics, Deep Learning, Natural Language
+                    Processing, Computer Vision, and Automation.</li>
+                <li>Offers a vibrant ecosystem of technical clubs, including Coding Club, AI & ML Club, Data Science
+                    Club, Analytics Club, Innovation Club, and Hackathon Club, fostering peer learning, exploration, and
+                    creativity.</li>
+                <li>Provides exclusive GATE (CS/IT) and advanced programming coaching along with training for top
+                    industry certifications and higher studies.</li>
+                <li>Regularly conducts guest lectures, AI/ML workshops, data science bootcamps, and hackathons with
+                    leading industry and academic experts.</li>
+                <li>Emphasizes project-based learning, encouraging students to deliver real-world solutions in AI, Data
+                    Science, and ML-driven applications.</li>
+                <li>Facilitates internships and industrial visits through partnerships with tech giants, AI startups,
+                    and analytics-driven organizations.</li>
+                <li>Promotes active participation in national and international AI/ML competitions, data prediction
+                    contests, and innovation events, with remarkable student achievements.</li>
+                <li>Focuses on holistic growth, providing opportunities in leadership, entrepreneurship, and social
+                    impact projects in AI and Data Science domains.</li>
+            </ul>
+        </div>
+        <div class="Departments-vision">
+            <h3 id="Vision">Vision</h3>
+            <p>At AITech, we are committed to developing innovative and ethically responsible professionals in
+                Artificial Intelligence, Data Science, and Machine Learning. Our graduates stand out as leaders and
+                innovators, driving meaningful change in technology, industry, and global society.</p>
+        </div>
+        <div class="Departments-mission">
+            <h3 id="Mission">Mission</h3>
+            <ul>
+                <li>Creating a transformative academic environment that cultivates advanced analytical, problem-solving,
+                    and AI/ML capabilities.</li>
+                <li>Equipping learners with industry-relevant competencies through Centres of Excellence in Artificial
+                    Intelligence, Data Science, and Machine Learning.</li>
+                <li>Inspiring creativity and critical thinking to advance innovation, address complex real-world
+                    challenges, and nurture entrepreneurial leaders in next-gen technologies.</li>
+            </ul>
+        </div>
+        <div class="Departments-benifits">
+            <h3 id="Benefits">Benifits</h3>
+            <ol>
+                <li>Real-world Project Experience through Advanced AI/ML and Data Science Modules</li>
+                <li>In-depth Skill Development in Machine Learning, Big Data, and Intelligent Automation</li>
+                <li>Strong Placement Support with Top IT, AI, and Analytics Companies</li>
+                <li>Pathways to Specialized Roles in AI Research, Data Science, and Machine Learning Engineering</li>
+                <li>Opportunities for Prestigious Careers in Technology Giants and Higher Studies Worldwide</li>
+                <li>Direct Exposure to Research, Innovation, and Startup Ecosystems in Artificial Intelligence and Data
+                    Science</li>
+            </ol>
+        </div>
+
+        <div class="Departments-faculty-table">
+            <h3 id="Faculty Details">Faculty Details</h3>
+            <div class="Departments-faculty-table-search-box">
+                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search by any field...">
+            </div>
+
+            <table class="Departments-faculty-table" id="facultyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
+                        <th>Expertise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ms. Indira T</td>
+                        <td>HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Data Science</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Mr. Harish V</td>
+                        <td>Asst. HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Data Science</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Ms. Janani P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Data Science</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Mr. Hari Prasad S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Data Science</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Ms. Swetha K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>AI & ML</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Mr. Anand Kumar T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>AI & ML</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Ms. Keerthana M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>AI & ML</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Ms. Bhavani R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Deep Learning</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Mr. Yogeshwaran K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Deep Learning</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Mr. Gokulraj N</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Big Data Analytics</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Mr. Balaji R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Big Data Analytics</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Ms. Sandhiya T</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Big Data Analytics</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Ms. Sharmila B</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Cybersecurity</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Ms. Priyadharshini R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Cybersecurity</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Ms. Sowmya L</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Blockchain</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Mr. Senthil Raj P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Blockchain</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Ms. Pavithra R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Blockchain</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Ms. Ramya L</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>AI Mathematics</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Mr. Raghavendran P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>AI Ethics</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Ms. Lavanya K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Full Stack AI</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+
+        <div class="Departments-CE-Titles">
+            <div class="banner-img">
+                <img src="/images/CO_banner1.jpg">
+                <h2>B.Tech Artificial Intalligence and Data Science</h2>
+            </div>
+        </div>
+
+        <div id="btechaids" class="Departments-CE-Choose">
+            <div class="choose-container">
+                <div class="text-section">
+                    <h3 id="btechaidssrtc">WHY CHOOSE B.TECH AIDS IN AITECH @ SRTC</h3>
+                    <ul>
+                        <li><strong>Modern Curriculum:</strong> Covers AI, ML, Data Science, Cybersecurity, IoT, and
+                            Cloud Computing.</li>
+                        <li><strong>Advanced Labs:</strong> Hands-on coding, real-time projects, and hackathon exposure.
+                        </li>
+                        <li><strong>Industry Connect:</strong> Internships, live projects, and strong placement support.
+                        </li>
+                        <li><strong>Expert Faculty:</strong> Skilled professors and industry mentors for guidance.</li>
+                        <li><strong>Career Growth:</strong> Prepares you for top roles like Software Developer, Data
+                            Scientist, AI Engineer.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="Departments-Programme-scope">
+            <div class="programme-scope-content">
+                <div class="text-section">
+                    <h3 id="btechaidsps">PROGRAMME SCOPE</h3>
+                    <p>
+                        The B.Tech Artificial Intelligence and Data Science (AIDS) programme offers vast opportunities
+                        in
+                        emerging
+                        technologies that drive the digital era. Graduates are equipped with strong foundations in
+                        computer science,
+                        mathematics, AI techniques, and data analytics, enabling them to:
+                    </p>
+                    <ul>
+                        <li>Design and develop intelligent systems for automation, decision-making, and problem-solving.
+                        </li>
+                        <li>Analyze and interpret large-scale data to extract actionable insights for businesses and
+                            industries.</li>
+                        <li>Work in diverse sectors such as healthcare, finance, cybersecurity, IoT, robotics, and smart
+                            city development.</li>
+                        <li>Pursue advanced research in AI, Machine Learning, Deep Learning, and Big Data Analytics.
+                        </li>
+                        <li>Excel in global IT companies, startups, research organizations, and government sectors as
+                            Data Scientists, AI Engineers, ML Specialists, and more.</li>
+                        <li>Contribute to societal advancements through ethical and sustainable AI solutions.</li>
+                    </ul>
+                </div>
+                <div class="image-section">
+                    <img src="../images/Aitech.jpg" alt="AI Tech">
+                </div>
+            </div>
+        </div>
+
+        <section class="learning-scope">
+            <div class="learning-scope-container">
+                <div class="image-section">
+                    <img src="../images/Aitech.jpg" alt="AI Tech">
+                </div>
+                <div class="text-section">
+                    <h3>LEARNING SCOPE</h3>
+                    <p>
+                        The programme provides students with extensive learning opportunities, ensuring they gain
+                        practical knowledge and technical expertise to thrive in the AI-driven world:
+                    </p>
+                    <ul>
+                        <li>Strong foundation in programming, mathematics, and statistical modeling for AI applications.
+                        </li>
+                        <li>Hands-on experience with Machine Learning, Deep Learning, and Natural Language Processing
+                            tools.</li>
+                        <li>Proficiency in Big Data technologies and real-time data analytics.</li>
+                        <li>Exposure to cloud computing, IoT, and advanced computing platforms.</li>
+                        <li>Industry-oriented projects, internships, and certifications to bridge the gap between
+                            academia and industry.</li>
+                        <li>Skill development in problem-solving, innovation, and research methodologies.</li>
+                        <li>Opportunities to participate in hackathons, workshops, and AI-based competitions for
+                            practical insights.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="programme-section">
+            <div class="programme-title">Programme Details</div>
+
+            <div class="programme-accordion">
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Educational Objectives</div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>Career Success:</strong> Graduates will build successful careers in AI, Data
+                                Science, and related fields.</li>
+                            <li><strong>Lifelong Learning:</strong> Pursue higher studies, research, or skill
+                                development.</li>
+                            <li><strong>Professionalism:</strong> Exhibit ethics, teamwork, and leadership.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Outcomes</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Engineering Knowledge:</strong> Apply maths, science, engineering, and AI-DS
+                                fundamentals.</li>
+                            <li><strong>Problem Analysis:</strong> Analyze and formulate complex engineering problems.
+                            </li>
+                            <li><strong>Design Solutions:</strong> Design AI/DS-based systems with societal concern.
+                            </li>
+                            <li><strong>Investigations:</strong> Apply research methods, experiments, and analysis.</li>
+                            <li><strong>Tool Usage:</strong> Use tools, software, and techniques effectively.</li>
+                            <li><strong>Society:</strong> Address societal, legal, and cultural issues using AI/DS.</li>
+                            <li><strong>Sustainability:</strong> Understand environmental impact and promote
+                                sustainability.</li>
+                            <li><strong>Ethics:</strong> Follow ethical practices and responsibilities.</li>
+                            <li><strong>Teamwork:</strong> Work individually and in multidisciplinary teams.</li>
+                            <li><strong>Communication:</strong> Present effectively to peers and society.</li>
+                            <li><strong>Project Management:</strong> Apply management and finance principles.</li>
+                            <li><strong>Lifelong Learning:</strong> Embrace continuous learning.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Specific Outcomes</div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>AI & ML Proficiency:</strong> Design intelligent AI/ML systems for real-world
+                                needs.</li>
+                            <li><strong>Data Analytics:</strong> Analyze and visualize complex data for insights.</li>
+                            <li><strong>Innovative Solutions:</strong> Solve real problems using ethical and sustainable
+                                AI/DS.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+
+
+        <div class="Departments-CE-Titles">
+            <div class="banner-img">
+                <img src="/images/CO_banner1.jpg">
+            <h2>B.E. Artificial Intalligence and Machine learning</h2>
+            </div>
+        </div>
+
+        <div id="beaiml" class="Departments-CE-Choose">
+            <div class="choose-container">
+                <div class="text-section">
+                    <h3 id="beaimlsrtc">WHY CHOOSE B.E. AIML IN AITECH @ SRTC</h3>
+                    <ul>
+                        <li><strong>Modern Curriculum:</strong> Comprehensive coverage of Artificial Intelligence,
+                            Machine Learning, Neural Networks, Deep Learning, and Data Analytics.</li>
+                        <li><strong>Advanced Labs:</strong> State-of-the-art labs with hands-on training, real-world
+                            projects, and AI model deployment experience.</li>
+                        <li><strong>Industry Connect:</strong> Strong collaboration with tech companies for internships,
+                            workshops, and placement opportunities.</li>
+                        <li><strong>Expert Faculty:</strong> Experienced academicians and industry professionals
+                            providing personalized mentorship.</li>
+                        <li><strong>Career Growth:</strong> Equips students for roles like AI Engineer, ML Developer,
+                            Data Scientist, and Research Analyst.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="Departments-Programme-scope">
+            <div class="programme-scope-content">
+                <div class="text-section">
+                    <h3 id="beaimlps">PROGRAMME SCOPE</h3>
+                    <p>
+                        The B.E. Artificial Intelligence and Machine Learning (AIML) programme opens doors to
+                        cutting-edge
+                        opportunities in intelligent technologies shaping the future. Graduates gain strong expertise in
+                        computer science, mathematics, AI algorithms, and ML techniques, enabling them to:
+                    </p>
+                    <ul>
+                        <li>Design and build AI-driven systems capable of advanced decision-making and automation.</li>
+                        <li>Develop and optimize machine learning models for real-world applications.</li>
+                        <li>Work across industries such as healthcare, finance, cybersecurity, robotics, and autonomous
+                            systems.</li>
+                        <li>Pursue higher studies and research in AI, ML, Deep Learning, and Cognitive Computing.</li>
+                        <li>Excel in global tech companies, startups, and R&D organizations as AI/ML Engineers, Data
+                            Scientists, and Solution Architects.</li>
+                        <li>Contribute to sustainable and ethical AI solutions for societal progress.</li>
+                    </ul>
+                </div>
+                <div class="image-section">
+                    <img src="../images/Aitech.jpg" alt="AI Tech">
+                </div>
+            </div>
+        </div>
+
+        <section class="learning-scope">
+            <div class="learning-scope-container">
+                <div class="image-section">
+                    <img src="../images/Aitech.jpg" alt="AI Tech">
+                </div>
+                <div class="text-section">
+                    <h3>LEARNING SCOPE</h3>
+                    <p>
+                        The AIML programme ensures students gain deep technical knowledge and practical expertise
+                        to excel in the evolving AI landscape:
+                    </p>
+                    <ul>
+                        <li>Comprehensive understanding of AI principles, algorithms, and modern ML frameworks.</li>
+                        <li>Hands-on experience in building intelligent models using Neural Networks and Deep Learning
+                            techniques.</li>
+                        <li>Exposure to Natural Language Processing, Computer Vision, and Reinforcement Learning.</li>
+                        <li>Training in cloud platforms, IoT integrations, and scalable AI solutions.</li>
+                        <li>Participation in industry projects, internships, and certifications for real-world
+                            readiness.</li>
+                        <li>Enhancement of analytical, problem-solving, and research skills for innovative solutions.
+                        </li>
+                        <li>Opportunities to compete in hackathons, AI innovation challenges, and collaborative
+                            projects.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="programme-section">
+            <div class="programme-title">Programme Details</div>
+
+            <div class="programme-accordion">
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Educational Objectives</div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>Career Success:</strong> Graduates will build successful careers in Artificial
+                                Intelligence,
+                                Machine Learning, Data Science, and related fields in academia, industry, or
+                                entrepreneurship.</li>
+                            <li><strong>Lifelong Learning:</strong> Graduates will pursue advanced studies, research, or
+                                skill
+                                development in emerging technologies within AI and ML domains.</li>
+                            <li><strong>Professionalism:</strong> Graduates will demonstrate strong ethical values,
+                                teamwork, and
+                                leadership to solve societal and industrial challenges using AI and ML.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Outcomes</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Engineering Knowledge:</strong> Apply knowledge of mathematics, statistics,
+                                science, and
+                                engineering fundamentals to solve complex problems in Artificial Intelligence and
+                                Machine Learning.
+                            </li>
+                            <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze problems in AI/ML
+                                using
+                                computing, mathematical, and scientific principles.</li>
+                            <li><strong>Design/Development of Solutions:</strong> Design and implement AI/ML-based
+                                systems or
+                                solutions that address specified needs with due consideration for safety, security, and
+                                societal
+                                impact.</li>
+                            <li><strong>Conduct Investigations:</strong> Utilize research-based knowledge and
+                                experimental
+                                techniques to analyze, interpret data, and provide meaningful solutions to AI/ML
+                                challenges.</li>
+                            <li><strong>Modern Tool Usage:</strong> Select and use appropriate tools, frameworks, and
+                                technologies
+                                to develop, analyze, and evaluate AI/ML models and solutions, aware of their
+                                limitations.</li>
+                            <li><strong>Engineer and Society:</strong> Assess societal, health, safety, legal, and
+                                cultural issues
+                                related to AI/ML and implement solutions responsibly.</li>
+                            <li><strong>Environment and Sustainability:</strong> Evaluate the impact of AI/ML solutions
+                                on the
+                                environment and society, and promote sustainable development.</li>
+                            <li><strong>Ethics:</strong> Apply ethical principles and commit to professional
+                                responsibilities and
+                                societal norms within the AI/ML field.</li>
+                            <li><strong>Individual and Team Work:</strong> Function effectively as an individual or as a
+                                member/leader in diverse, multidisciplinary teams.</li>
+                            <li><strong>Communication:</strong> Communicate effectively about complex AI/ML solutions
+                                and activities
+                                through documentation, reports, and presentations to varied audiences.</li>
+                            <li><strong>Project Management and Finance:</strong> Apply principles of project management
+                                and finance
+                                to plan, lead, and execute projects within multidisciplinary settings.</li>
+                            <li><strong>Lifelong Learning:</strong> Recognize the need for, and actively engage in,
+                                independent and
+                                lifelong learning amidst technological advancements in AI and ML.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Specific Outcomes</div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li><strong>AI & ML Proficiency:</strong> Apply core concepts of Artificial Intelligence and
+                                Machine
+                                Learning to design, develop, and deploy intelligent systems for real-world applications.
+                            </li>
+                            <li><strong>Data Analytics and Modelling:</strong> Analyze, visualize, and interpret complex
+                                data for
+                                AI-driven decision-making using modern tools, algorithms, and techniques.</li>
+                            <li><strong>Ethical and Societal Solutions:</strong> Develop AI/ML solutions addressing
+                                societal,
+                                industrial, and environmental challenges while upholding ethics and responsibility.</li>
+                        </ul>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="labs-section">
+            <h3 class="labs-title">Lab Facilities</h3>
+            <div class="labs-container">
+
+                <div class="lab-card">
+                    <h3>AI & ML Lab</h3>
+                    <ul>
+                        <li>Python & TensorFlow</li>
+                        <li>Machine Learning Projects</li>
+                        <li>AI-driven Applications</li>
+                    </ul>
+                    <button class="lab-btn">Know More</button>
+                </div>
+
+                <div class="lab-card">
+                    <h3>Deep Learning Lab</h3>
+                    <ul>
+                        <li>Neural Network Training</li>
+                        <li>Image & Video Processing</li>
+                        <li>Advanced DL Architectures</li>
+                    </ul>
+                    <button class="lab-btn">Explore</button>
+                </div>
+
+                <div class="lab-card shared-card">
+                    <h3>Shared With</h3>
+                    <p>Tech Sphere</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <div class="Departments-hod-message">
+            <h3 id="hod">HoD's Message</h3>
+            <h4>Welcome to the AITech Department</h4>
+
+            <p>Artificial Intelligence is reshaping the future, unlocking new opportunities across industries such as
+                healthcare, smart cities, finance, and beyond. At AITech, we strive to develop future-ready
+                professionals with expertise in AI, Machine Learning, Data Science, and Intelligent Systems.</p>
+
+            <p>Our comprehensive curriculum combines strong theoretical foundations with practical experience, delivered
+                by experienced faculty in modern labs and through collaborations with industry partners. We encourage
+                our students to participate in impactful projects, internships, and research that cultivate both
+                technical abilities and innovative thinking.</p>
+
+            <p>As the Head of the Department, I warmly invite passionate learners to join AITech and lead the
+                advancement of responsible and transformative Artificial Intelligence technologies.</p>
+
+            <p class="signature">Warm regards,<br>
+                Ms. Indira T<br>
+                HoD – AITech<br>
+                Sri Renuga Technical Campus</p>
+        </div>
+
+        <script src="Departments.js"></script>
+
+    </div>
+</body>
+
+</html>

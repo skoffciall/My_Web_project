@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MechFusion</title>
+    <link rel="stylesheet" href="../Main page/style.css">
+    <link rel="stylesheet" href="Departments.css">
+    <script src="../Main page/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+    <div id="header"></div>
+    <div class="Departments-container">
+        <h2>MechFusion</h2>
+        <div class="Departments-about-department">
+            <h3>About the Department</h3>
+            <p>Welcome to the Department of MechFusion at Sri Renuga Technical Campus. Our department is at the
+                forefront of innovation, bridging the gap between theory and practical application in mechanical
+                engineering. We are dedicated to shaping future-ready engineers who drive technological advancements in
+                areas such as robotics, advanced manufacturing, thermal systems, and automation.<br><br>
+
+                Through a blend of a strong academic foundation, modern laboratories, research-driven learning, and
+                robust industry collaborations, MechFusion equips students with the knowledge and skills to excel in
+                fields including CAD/CAM, fluid dynamics, renewable energy, smart manufacturing, and
+                mechatronics.<br><br>
+            </p>
+            <i>Join MechFusion — where engineering innovation meets real-world solutions.</i>
+        </div>
+
+        <div class="Departments-titles">
+            <ul>
+                <li><a href="#MechFusionsrtc"><i class="fas fa-graduation-cap"></i> Why MechFusion @ SRTC</a></li>
+                <li><a href="#Vision"><i class="fas fa-eye"></i> Vision</a></li>
+                <li><a href="#Mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+                <li><a href="#Benefits"><i class="fas fa-gift"></i> Benefits</a></li>
+                <li><a href="#Faculty Details"><i class="fas fa-users"></i> Faculty Details</a></li>
+
+                <li>
+                    <a><i class="fas fa-book-open"></i> Courses Under MechFusion</a>
+                    <ul>
+                        <li>
+                            <a href="#beme"><i class="fas fa-microchip"></i> B.E. Mechanical Engineering</a>
+                        </li>
+                        <li>
+                            <a href="#meed"><i class="fas fa-microchip"></i> M.E. Engineering Design</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="#labfacilities"><i class="fas fa-flask"></i> Lab Facilities</a></li>
+                <li><a href="#hod"><i class="fas fa-user-tie"></i> HoD's Message</a></li>
+            </ul>
+        </div>
+        <div class="why-Departments-at-SRTC">
+            <h3 id="MechFusionsrtc">Why MechFusion @ SRTC?</h3>
+            <ul>
+                <li>Led by experienced faculty specializing in Robotics, CAD/CAM, Advanced Manufacturing, Thermal
+                    Engineering, and Mechatronics.</li>
+                <li>Features advanced laboratories equipped for fabrication, testing, automation, material science, and
+                    computational simulations.</li>
+                <li>Houses industry-collaborated R&D labs in Smart Manufacturing, Renewable Energy, Industrial
+                    Automation, and Fluid Dynamics.</li>
+                <li>Offers a vibrant ecosystem of technical clubs, including Robotics Club, SAE Club, CAD/CAM Club,
+                    Thermal Engineering Club, Innovation Club, Material Science Club, and Automation Club, fostering
+                    peer learning and creative exploration.</li>
+                <li>Provides exclusive GATE (ME) coaching and specialized training for government exams and higher
+                    research opportunities.</li>
+                <li>Regularly conducts expert-led seminars, industrial workshops, and technical fests with industry
+                    leaders and academicians.</li>
+                <li>Emphasizes project-based learning, encouraging students to build prototypes and solve contemporary
+                    engineering challenges.</li>
+                <li>Facilitates internships and industrial visits through partnerships with leading manufacturing,
+                    automotive, and energy companies.</li>
+                <li>Promotes active participation in national and international engineering competitions, with students
+                    earning awards and recognition.</li>
+                <li>Focuses on holistic growth, offering opportunities in leadership, entrepreneurship, and community
+                    engagement for mechanical engineers.</li>
+            </ul>
+        </div>
+        <div class="Departments-vision">
+            <h3 id="Vision">Vision</h3>
+            <p>At MechFusion, our vision is to shape mechanically adept engineers who distinguish themselves in
+                research, product design, and sustainable innovation. We aim to empower our graduates with strong
+                ethics, social responsibility, and entrepreneurial abilities for leadership in the global industrial
+                landscape.</p>
+        </div>
+        <div class="Departments-mission">
+            <h3 id="Mission">Mission</h3>
+            <ul>
+                <li>Creating a dynamic learning environment that fosters advanced technical skills and promotes
+                    mechanical engineering excellence.</li>
+                <li>Equipping students with industry-relevant competencies via Centres of Excellence in Automation,
+                    Robotics, Advanced Materials, and Energy Engineering.</li>
+                <li>Encouraging critical thinking and creativity to drive innovation, address real-world engineering
+                    problems, and nurture future-ready innovators and entrepreneurs.</li>
+            </ul>
+        </div>
+        <div class="Departments-benifits">
+            <h3 id="Benefits">Benifits</h3>
+            <ol>
+                <li>Hands-on Project Experience through Fabrication, Design, and Prototyping Modules</li>
+                <li>Specialized Skill Development in Robotics, CAD/CAM, and Automation</li>
+                <li>Placements in top manufacturing, automotive, and engineering services companies</li>
+                <li>Core Placement Support in Mechanical Design, Manufacturing, and R&D Firms</li>
+                <li>Pathways to Prestigious Roles in the Public Sector and Research Institutes</li>
+                <li>Opportunities for involvement in engineering research, design, and innovation projects</li>
+            </ol>
+        </div>
+
+        <div class="Departments-faculty-table">
+            <h3 id="Faculty Details">Faculty Details</h3>
+            <div class="Departments-faculty-table-search-box">
+                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search by any field...">
+            </div>
+            <table class="Departments-faculty-table" id="facultyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
+                        <th>Expertise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>Mr. Shanmuga Raj M</td>
+                        <td>HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Thermal Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Mr. Vasanth Raj P</td>
+                        <td>Asst HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Thermal Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td>Mr. Vikas P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Manufacturing Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td>Mr. Shankar K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Material Science</td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td>Mr. Arul Kumar D</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Automobile Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td>Mr. Vinoth K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Automobile Engineering</td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td>Mr. Satheesh M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>CAD/CAM</td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td>Mr. Dhanasekar P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>CAD/CAM</td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td>Mr. Muthukumaran P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Robotics</td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td>Mr. Kiran B</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Robotics</td>
+                    </tr>
+                    <tr>
+                        <td>11.</td>
+                        <td>Mr. Prabakaran S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Mechatronics</td>
+                    </tr>
+                    <tr>
+                        <td>12.</td>
+                        <td>Mr. Subramani P</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Mechatronics</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+
+
+
+        <div class="Departments-CE-Titles">
+            <div class="banner-img">
+                <img src="/images/CO_banner1.jpg">
+                <h2>B.E. Mechanical Engineering</h2>
+            </div>
+        </div>
+
+        <div id="beme" class="Departments-CE-Choose">
+            <div class="choose-container">
+                <div class="text-section">
+                    <h3 id="bemechsrtc">WHY CHOOSE B.E. MECHANICAL ENGINEERING IN MECHFUSION @ SRTC</h3>
+                    <ul>
+                        <li><strong>Comprehensive Curriculum:</strong> Encompasses Thermodynamics, Fluid Mechanics,
+                            Strength of
+                            Materials, Manufacturing Processes, Machine Design, Heat Transfer, CAD/CAM, Robotics, and
+                            Industrial
+                            Engineering.</li>
+                        <li><strong>Advanced Labs:</strong> Hands-on experience with thermal engineering, production
+                            technology,
+                            material testing, computer-aided engineering design, and real-world mechanical systems.</li>
+                        <li><strong>Industry Connect:</strong> Internships, live industry projects, and strong placement
+                            support
+                            in manufacturing, automotive, power, aerospace, and emerging technology sectors.</li>
+                        <li><strong>Expert Faculty:</strong> Skilled professors and experienced industry mentors provide
+                            personalized guidance on projects and research.</li>
+                        <li><strong>Career Growth:</strong> Prepares you for diverse roles such as Design Engineer,
+                            Maintenance
+                            Engineer, Production Engineer, Quality Analyst, Research Associate, and Project Manager in
+                            core
+                            industries.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="Departments-Programme-scope">
+            <div class="programme-scope-content">
+                <div class="text-section">
+                    <h3 id="bemechps">PROGRAMME SCOPE</h3>
+                    <p>
+                        The B.E. Mechanical Engineering programme opens up varied opportunities in traditional and
+                        advanced
+                        engineering sectors. Graduates build strong foundations in core mechanical subjects and
+                        interdisciplinary skills, enabling them to:
+                    </p>
+                    <ul>
+                        <li>Design, analyze, and develop machines, engines, and systems for energy, transportation,
+                            automation,
+                            and manufacturing.</li>
+                        <li>Optimize processes in machining, fabrication, heat and mass transfer, quality control, and
+                            sustainable engineering practices.</li>
+                        <li>Work across sectors such as automotive, aerospace, power plants, process industries,
+                            defense,
+                            consulting, and research labs.</li>
+                        <li>Pursue higher studies or research in areas like robotics, mechatronics, computational
+                            mechanics,
+                            renewable energy, and advanced materials.</li>
+                        <li>Excel in core engineering companies, plant operations, R&D organizations, and government
+                            sectors as
+                            Mechanical Engineers, Production Managers, Quality Controllers, and Technical Consultants.
+                        </li>
+                        <li>Drive technological progress and industrial advancement through innovative, safe, and
+                            sustainable
+                            engineering solutions.</li>
+                    </ul>
+                </div>
+                <div class="image-section">
+                    <img src="../images/MechanicalEngineering.jpg" alt="Mechanical Engineering">
+                </div>
+            </div>
+        </div>
+
+        <section class="learning-scope">
+            <div class="learning-scope-container">
+                <div class="image-section">
+                    <img src="../images/MechLab.jpg" alt="Mechanical Engineering Lab">
+                </div>
+                <div class="text-section">
+                    <h3>LEARNING SCOPE</h3>
+                    <p>
+                        The programme offers robust learning avenues to build technical expertise and practical
+                        competence for
+                        the mechanical engineering profession:
+                    </p>
+                    <ul>
+                        <li>Solid grounding in applied mathematics, engineering mechanics, thermodynamics, and materials
+                            science
+                            from early semesters.</li>
+                        <li>Project-based learning and hands-on training in design, manufacturing, fluid machinery,
+                            thermal
+                            science, vibration, and automation.</li>
+                        <li>Proficiency in CAD/CAM, finite element analysis, control systems, and industrial management.
+                        </li>
+                        <li>Exposure to automotive systems, robotics, energy systems, and sustainability through
+                            electives and
+                            capstone projects.</li>
+                        <li>Participation in industry-oriented projects, internships, certifications, and technical
+                            fests for
+                            practical readiness.</li>
+                        <li>Skill development in innovation, team working, problem-solving, and research for dynamic
+                            engineering
+                            careers.</li>
+                        <li>Opportunities to compete in design competitions, workshops, and national/international
+                            mechanical
+                            engineering events.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <section class="programme-section">
+            <div class="programme-title">Programme Details</div>
+
+            <div class="programme-accordion">
+
+                <!-- PEOs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Educational Objectives (PEOs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Career Success:</strong> Graduates will establish successful careers in
+                                mechanical
+                                engineering and related fields such as manufacturing, automotive, thermal systems, and
+                                design
+                                engineering.</li>
+                            <li><strong>Lifelong Learning:</strong> Graduates will pursue higher studies, research, or
+                                professional development to stay updated with advancements in mechanical engineering and
+                                emerging technologies.</li>
+                            <li><strong>Professionalism:</strong> Graduates will demonstrate ethics, teamwork,
+                                leadership, and a
+                                commitment to serving society responsibly through engineering solutions.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- POs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Outcomes (POs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Engineering Knowledge:</strong> Apply knowledge of mathematics, science,
+                                engineering
+                                fundamentals, and mechanical engineering principles to solve complex engineering
+                                problems.</li>
+                            <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze engineering problems
+                                using
+                                principles of mechanics, thermodynamics, and materials science.</li>
+                            <li><strong>Design/Development of Solutions:</strong> Design mechanical systems, components,
+                                or
+                                processes to meet specified needs while considering public health, safety, and
+                                environmental
+                                factors.</li>
+                            <li><strong>Conduct Investigations:</strong> Conduct experiments, analyze and interpret
+                                data, and
+                                synthesize information to draw valid conclusions in mechanical engineering contexts.
+                            </li>
+                            <li><strong>Modern Tool Usage:</strong> Utilize modern engineering tools, software, and
+                                hardware to
+                                model, analyze, and manufacture mechanical systems, with an understanding of their
+                                limitations.
+                            </li>
+                            <li><strong>Engineer and Society:</strong> Apply engineering reasoning to assess societal,
+                                health,
+                                safety, legal, and cultural impacts of mechanical engineering solutions.</li>
+                            <li><strong>Environment and Sustainability:</strong> Evaluate the impact of engineering
+                                solutions in
+                                environmental and societal contexts, and promote sustainable development.</li>
+                            <li><strong>Ethics:</strong> Apply ethical principles and adhere to professional
+                                responsibilities
+                                and norms of mechanical engineering practice.</li>
+                            <li><strong>Individual and Team Work:</strong> Function effectively as an individual and as
+                                a team
+                                member or leader in multidisciplinary engineering teams.</li>
+                            <li><strong>Communication:</strong> Communicate effectively on complex engineering
+                                activities with
+                                the engineering community and society at large, through technical reports,
+                                documentation, and
+                                presentations.</li>
+                            <li><strong>Project Management and Finance:</strong> Demonstrate knowledge of engineering
+                                and
+                                management principles and apply them to lead and manage projects in multidisciplinary
+                                environments.</li>
+                            <li><strong>Lifelong Learning:</strong> Recognize the need for, and engage in, independent
+                                and
+                                lifelong learning in the context of technological change in mechanical engineering.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- PSOs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Specific Outcomes (PSOs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Mechanical System Design:</strong> Apply core concepts of mechanical engineering
+                                to
+                                analyze, design, and develop mechanical systems for practical engineering applications.
+                            </li>
+                            <li><strong>Manufacturing & Thermal Expertise:</strong> Utilize advanced manufacturing
+                                techniques
+                                and thermal engineering principles for efficient processes, product development, and
+                                energy
+                                management.</li>
+                            <li><strong>Innovative & Sustainable Solutions:</strong> Develop mechanical engineering
+                                solutions
+                                that address industrial and societal challenges through innovative, ethical, and
+                                sustainable
+                                approaches.</li>
+                        </ol>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="Departments-CE-Titles">
+            <div class="banner-img">
+                <img src="/images/CO_banner1.jpg">
+                <h2>M.E. Engineering Desgin</h2>
+            </div>
+        </div>
+
+        <div id="meed" class="Departments-CE-Choose">
+            <div class="choose-container">
+                <div class="text-section">
+                    <h3 id="meedsrtc">WHY CHOOSE M.E. ENGINEERING DESIGN IN MECHFUSION @ SRTC</h3>
+                    <ul>
+                        <li><strong>Comprehensive Curriculum:</strong> Covers Engineering Design Concepts, Advanced
+                            Mechanics,
+                            Simulation & Modelling, Product Optimization, CAD/CAE Tools, Finite Element Methods, and
+                            Design of
+                            Mechanical Systems.</li>
+                        <li><strong>Research-Driven Labs:</strong> Hands-on learning in robotics, digital simulation,
+                            product
+                            lifecycle management, vibration analysis, machine elements, and rapid prototyping.</li>
+                        <li><strong>Industry Integration:</strong> Internships, real-time industry projects, and
+                            mentoring with
+                            leading firms in automotive, manufacturing, energy, and product design sectors.</li>
+                        <li><strong>Expert Faculty:</strong> Guided by experienced professors and industry experts
+                            specializing
+                            in design innovation, sustainability, and advanced modelling.</li>
+                        <li><strong>Career Versatility:</strong> Opens global careers as Design Engineer, Project
+                            Engineer, R&D
+                            Engineer, Mechanical Designer, Analyst, and also provides a foundation for research or
+                            academic
+                            positions.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="Departments-Programme-scope">
+            <div class="programme-scope-content">
+                <div class="text-section">
+                    <h3 id="meedps">PROGRAMME SCOPE</h3>
+                    <p>
+                        The M.E. Engineering Design program empowers students with deep proficiency in design and
+                        analysis of
+                        mechanical systems across technology domains. Graduates are equipped to:
+                    </p>
+                    <ul>
+                        <li>Design, develop, and optimize innovative products, equipment, and machinery for diverse
+                            industrial
+                            applications.</li>
+                        <li>Apply advanced engineering and mathematical principles to create sustainable, efficient, and
+                            safe
+                            designs.</li>
+                        <li>Lead or participate in projects involving product lifecycle management, digital modelling,
+                            reverse
+                            engineering, and analysis of mechanical behaviour.</li>
+                        <li>Work in automobile, aerospace, energy, manufacturing, construction, biomedical, and robotics
+                            industries.</li>
+                        <li>Engage in advanced research in areas such as composite materials, advanced mechanisms,
+                            vibration and
+                            fracture analysis, tribology, and smart materials.</li>
+                        <li>Excel in core engineering companies, design consultancies, government R&D labs, and academia
+                            as
+                            Design Experts, R&D Engineers, or Professors.</li>
+                        <li>Contribute to technological advancement and societal well-being through ethical,
+                            sustainable, and
+                            creative engineering solutions.</li>
+                    </ul>
+                </div>
+                <div class="image-section">
+                    <img src="../images/EngDesign.jpg" alt="Engineering Design">
+                </div>
+            </div>
+        </div>
+
+        <section class="learning-scope">
+            <div class="learning-scope-container">
+                <div class="image-section">
+                    <img src="../images/DesignLab.jpg" alt="Engineering Design Lab">
+                </div>
+                <div class="text-section">
+                    <h3>LEARNING SCOPE</h3>
+                    <p>
+                        The programme ensures students gain robust technical knowledge and practical expertise to master
+                        the
+                        engineering design domain:
+                    </p>
+                    <ul>
+                        <li>Foundation in engineering mathematics, concepts of mechanical design, solid and fluid
+                            mechanics, and
+                            finite element analysis.</li>
+                        <li>Hands-on training in computer-aided design (CAD), computer-aided engineering (CAE), rapid
+                            prototyping, and design for manufacture and assembly.</li>
+                        <li>Exposure to product life cycle management, optimization techniques, vibration monitoring,
+                            composite
+                            and advanced materials, and experimental stress analysis.</li>
+                        <li>Industry-based projects, internships, simulation labs, and certification programs connecting
+                            academics to real-world engineering practice.</li>
+                        <li>Skill building in creative problem solving, technical communication, innovation, and
+                            research
+                            methodologies for advanced design challenges.</li>
+                        <li>Opportunities to present at conferences, participate in design competitions, and collaborate
+                            on
+                            interdisciplinary design projects.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="programme-section">
+            <div class="programme-title">Programme Details</div>
+
+            <div class="programme-accordion">
+
+                <!-- PEOs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Educational Objectives (PEOs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Career Success:</strong> Graduates will build successful careers in engineering
+                                design
+                                and related fields in industry, research, or entrepreneurship.</li>
+                            <li><strong>Lifelong Learning:</strong> Graduates will pursue advanced studies, research, or
+                                continuous skill enhancement in cutting-edge areas of engineering design and technology.
+                            </li>
+                            <li><strong>Professionalism:</strong> Graduates will demonstrate strong ethical standards,
+                                teamwork,
+                                and leadership to address societal and industrial challenges through design innovation.
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- POs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Outcomes (POs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Engineering Knowledge:</strong> Apply advanced knowledge of mathematics,
+                                science, and
+                                engineering fundamentals to solve complex problems in engineering design.</li>
+                            <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze engineering problems
+                                using
+                                design, mechanical, and scientific principles.</li>
+                            <li><strong>Design/Development of Solutions:</strong> Design and develop systems,
+                                components, or
+                                processes that meet specified requirements considering safety, reliability, and
+                                sustainability.
+                            </li>
+                            <li><strong>Conduct Investigations:</strong> Use research-based knowledge and experimental
+                                methods
+                                to characterize, analyze, and interpret engineering design data.</li>
+                            <li><strong>Modern Tool Usage:</strong> Select and utilize appropriate CAD/CAE tools,
+                                simulation
+                                software, and contemporary design technologies while understanding their limitations.
+                            </li>
+                            <li><strong>Engineer and Society:</strong> Assess and address societal, health, safety,
+                                legal, and
+                                cultural implications of engineering design solutions responsibly.</li>
+                            <li><strong>Environment and Sustainability:</strong> Evaluate the environmental impact of
+                                design
+                                solutions and practice sustainable and eco-friendly engineering.</li>
+                            <li><strong>Ethics:</strong> Uphold ethical principles and professional responsibilities in
+                                engineering design and development.</li>
+                            <li><strong>Individual and Team Work:</strong> Function effectively as an individual and as
+                                a leader
+                                or member in multidisciplinary and collaborative teams.</li>
+                            <li><strong>Communication:</strong> Communicate effectively about complex design concepts
+                                and
+                                activities through documentation, reports, and presentations to varied audiences.</li>
+                            <li><strong>Project Management and Finance:</strong> Apply project management principles,
+                                and
+                                evaluate economic and financial aspects to plan, lead, and execute engineering projects.
+                            </li>
+                            <li><strong>Lifelong Learning:</strong> Recognize the need for, and pursue, independent and
+                                lifelong
+                                learning in the context of evolving engineering design disciplines.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- PSOs -->
+                <div class="accordion-item">
+                    <div class="accordion-header">Programme Specific Outcomes (PSOs)</div>
+                    <div class="accordion-content">
+                        <ol>
+                            <li><strong>Design Innovation:</strong> Apply the principles of engineering design and
+                                optimization
+                                to develop innovative and efficient systems, products, or processes.</li>
+                            <li><strong>Simulation and Analysis:</strong> Analyze, model, and simulate engineering
+                                systems using
+                                modern computational tools to predict and improve performance.</li>
+                            <li><strong>Societal and Sustainable Design:</strong> Develop design solutions that address
+                                industrial and societal needs while ensuring ethical standards, safety, and
+                                sustainability.</li>
+                        </ol>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+
+
+
+
+
+
+
+        <section class="labs-section">
+            <h3 class="labs-title">Lab Facilities</h3>
+            <div class="labs-container">
+
+                <div class="lab-card">
+                    <h3>Embedded Systems & IoT Lab</h3>
+                    <ul>
+                        <li>Microcontroller Programming (ARM, AVR, PIC)</li>
+                        <li>IoT Device Development and Networking</li>
+                        <li>Real-time Embedded Project Implementation</li>
+                    </ul>
+                    <button class="lab-btn">Know More</button>
+                </div>
+
+                <div class="lab-card">
+                    <h3>VLSI & Signal Processing Lab</h3>
+                    <ul>
+                        <li>Digital IC Design and Simulation</li>
+                        <li>FPGA Programming and Prototyping</li>
+                        <li>Advanced Signal & Image Processing</li>
+                    </ul>
+                    <button class="lab-btn">Explore</button>
+                </div>
+
+                <div class="lab-card">
+                    <h3>Wireless Communication & Robotics Lab</h3>
+                    <ul>
+                        <li>Wireless Protocols and Network Simulation</li>
+                        <li>Robotics System Design and Control</li>
+                        <li>Automation and Sensor Integration</li>
+                    </ul>
+                    <button class="lab-btn">Learn More</button>
+                </div>
+
+                <div class="lab-card shared-card">
+                    <h3>Shared With</h3>
+                    <p>Tech Sphere</p>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <div class="Departments-hod-message">
+            <h3 id="hod">HoD's Message</h3>
+            <h4>Welcome to the CommuniTech Department</h4>
+            <p>
+                The field of Electronics and Communication Engineering is at the heart of technological innovation,
+                driving
+                advancements in areas such as embedded systems, wireless communication, IoT, VLSI, and smart
+                infrastructure. At
+                CommuniTech, we are committed to nurturing future-ready engineers equipped with the skills and knowledge
+                to
+                excel in these dynamic domains.
+            </p>
+            <p>
+                Our comprehensive curriculum blends rigorous theoretical learning with extensive practical experience,
+                facilitated by expert faculty in state-of-the-art laboratories. We actively collaborate with leading
+                industry
+                partners to provide students with opportunities for real-time projects, internships, and research that
+                foster
+                innovation and problem-solving abilities.
+            </p>
+            <p>
+                As the Head of the Department, I warmly invite aspiring engineers to join CommuniTech and be part of the
+                exciting journey toward shaping the future of electronics and communication technologies that impact
+                society and
+                industry globally.
+            </p>
+            <p class="signature">
+                Warm regards,<br>
+                [HoD's Name]<br>
+                HoD – CommuniTech Department<br>
+                Sri Renuga Technical Campus
+            </p>
+        </div>
+
+
+        <script src="Departments.js"></script>
+
+    </div>
+</body>
+
+</html>

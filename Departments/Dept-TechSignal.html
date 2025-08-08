@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSignal</title>
+    <link rel="stylesheet" href="../Main page/style.css">
+    <link rel="stylesheet" href="Departments.css">
+    <script src="../Main page/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+    <div id="header"></div>
+    <div class="Departments-container">
+        <h2>TechSignal</h2>
+        <div class="Departments-about-department">
+            <h3>About the Department</h3>
+            <p>Welcome to the Department of TechSignal at Sri Renuga Technical Campus. Our department is at the
+                forefront of innovation, bridging the gap between hardware and software, theory and practical
+                application. We are dedicated to shaping future-ready engineers who drive technological advancements in
+                Computer and Communication Engineering as well as Communication Systems.<br><br>
+
+                Through a strong academic foundation, advanced laboratories, research-driven learning, and strategic
+                industry collaborations, TechSignal equips students with the knowledge and hands-on skills essential to
+                excel in wireless communication, digital signal processing, network protocols, broadband technologies,
+                and AI-enabled communication systems.<br><br>
+            </p>
+            <i>Step into TechSignal — where connections empower technology and innovation begins.</i>
+        </div>
+
+        <div class="Departments-titles">
+            <ul>
+                <li><a href="#TechSignalsrtc"><i class="fas fa-graduation-cap"></i> Why TechSignal @ SRTC</a></li>
+                <li><a href="#Vision"><i class="fas fa-eye"></i> Vision</a></li>
+                <li><a href="#Mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+                <li><a href="#Benefits"><i class="fas fa-gift"></i> Benefits</a></li>
+                <li><a href="#Faculty Details"><i class="fas fa-users"></i> Faculty Details</a></li>
+
+                <li>
+                    <a><i class="fas fa-book-open"></i> Courses Under TechSignal</a>
+                    <ul>
+                        <li>
+                            <a href="#becce"><i class="fas fa-microchip"></i> B.E Computer and Communication
+                                Engineering</a>
+                        </li>
+                        <li>
+                            <a href="#mecs"><i class="fas fa-microchip"></i> M.E Communication Systems</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="#labfacilities"><i class="fas fa-flask"></i> Lab Facilities</a></li>
+                <li><a href="#hod"><i class="fas fa-user-tie"></i> HoD's Message</a></li>
+            </ul>
+        </div>
+        <div class="why-Departments-at-SRTC">
+            <h3 id="TechSignalsrtc">Why TechSignal @ SRTC?</h3>
+            <ul>
+                <li>Led by a dedicated faculty team specializing in Computer and Communication Engineering,
+                    Communication Systems, Wireless Networks, and Signal Processing.</li>
+                <li>Features advanced laboratories equipped with the latest software tools, communication simulators,
+                    network analyzers, and signal processing platforms for hands-on learning.</li>
+                <li>Houses industry-partnered R&D labs focusing on Communication Systems, Wireless & Mobile Networks,
+                    Digital Signal Processing, and Broadband Technologies.</li>
+                <li>Offers a vibrant ecosystem of technical clubs, including the Communication Club, Signal Processing
+                    Club, Networking Club, Embedded Systems Club, Innovation Club, and Robotics Club, fostering
+                    collaborative learning and technical innovation.</li>
+                <li>Provides exclusive GATE (ECE) coaching and specialized training for advanced certifications and
+                    higher studies in Communication Engineering.</li>
+                <li>Regularly conducts guest lectures, workshops, and technical symposiums with industry experts and
+                    academic leaders in communication technologies.</li>
+                <li>Strong emphasis on project-based learning, encouraging students to develop practical solutions in
+                    wireless communication, IoT connectivity, and network security.</li>
+                <li>Facilitates internships and industrial visits through partnerships with leading telecom companies,
+                    communication equipment manufacturers, and research institutions.</li>
+                <li>Promotes active participation in national and international technical competitions, conferences, and
+                    innovation contests with notable achievements in communication engineering domains.</li>
+                <li>Focuses on holistic development by offering opportunities in leadership, entrepreneurship, and
+                    community outreach within the field of communication engineering.</li>
+            </ul>
+        </div>
+        <div class="Departments-vision">
+            <h3 id="Vision">Vision</h3>
+            <p>At TechSignal, we are committed to nurturing proficient Computer and Communication Engineers and
+                Communication Systems specialists who excel in research, innovation, and industry applications. Our
+                graduates embody ethical values, social responsibility, and entrepreneurial spirit to lead advancements
+                in the evolving communication landscape globally.</p>
+        </div>
+        <div class="Departments-mission">
+            <h3 id="Mission">Mission</h3>
+            <ul>
+                <li>Creating an enriching academic environment that develops deep technical expertise and practical
+                    skills in Computer and Communication Engineering and Communication Systems.</li>
+                <li>Equipping learners with industry-relevant knowledge through Centres of Excellence focused on
+                    Wireless Communications, Signal Processing, Network Security, and IoT Connectivity.</li>
+                <li>Encouraging innovative thinking and problem-solving to address complex communication challenges and
+                    foster entrepreneurial leadership in emerging technologies.</li>
+            </ul>
+        </div>
+        <div class="Departments-benifits">
+            <h3 id="Benefits">Benifits</h3>
+            <ol>
+                <li>Hands-on Experience with Real-world Communication and Networking Projects</li>
+                <li>Specialized Training in Wireless Networks, Digital Signal Processing, and IoT Communication</li>
+                <li>Strong Placement Support with Leading Telecom, IT, and Communication Equipment Companies</li>
+                <li>Career Pathways in R&D, Network Design, Communication Systems Engineering, and Technical Leadership
+                </li>
+                <li>Opportunities for Higher Studies and Research in Prestigious National and International Institutes
+                </li>
+                <li>Exposure to Innovation, Startups, and Collaborative Research in Communication Technologies</li>
+            </ol>
+        </div>
+
+
+        <div class="Departments-faculty-table">
+            <h3 id="Faculty Details">Faculty Details</h3>
+            <div class="Departments-faculty-table-search-box">
+                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search by any field...">
+            </div>
+            <table class="Departments-faculty-table" id="facultyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
+                        <th>Expertise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>Ms. Aarthi R</td>
+                        <td>HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Communication Protocols</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Mr. Koushik M</td>
+                        <td>Asst. HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Communication Protocols</td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td>Ms. Aadhira S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Wireless Networks</td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td>Mr. Amarnath R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Wireless Networks</td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td>Mr. Mahesh R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Edge Computing</td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td>Mr. Nandhakumar M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Edge Computing</td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td>Ms. Jeevitha S</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Secure Communication</td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td>Ms. Kanakavalli R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Secure Communication</td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td>Mr. Jagannathan M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Optical Communication</td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td>Ms. Bhanupriya S</td>
+                        <td>Asst.  Professor</td>
+                        <td>M.E</td>
+                        <td>Optical Communication</td>
+                    </tr>
+                    <tr>
+                        <td>11.</td>
+                        <td>Ms. Vennila K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Quantum Computing</td>
+                    </tr>
+                    <tr>
+                        <td>12.</td>
+                        <td>Mr. Chandru K</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Quantum Computing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <div class="Departments-CE-Titles">
+            <h2 id="becce">B.E Computer and Communication Engineering</h2>
+            <ul>
+                <li><a href="#beccesrtc"><i class="fas fa-graduation-cap"></i> Why B.E. CCE in TechSignal @ SRTC</a>
+                </li>
+                <li><a href="#beccepeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives
+                        (PEOs)</a>
+                </li>
+                <li><a href="#beccepos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#beccepsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#beccecourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="beccepeos">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Career Success:</strong> Graduates will build successful careers in computer science,
+                    communication engineering, networking, and related technology fields across industry, research, and
+                    entrepreneurship.</li>
+                <li><strong>Lifelong Learning:</strong> Graduates will pursue higher studies, research, and continuous
+                    skill development in emerging areas such as advanced communication systems, cybersecurity, and
+                    intelligent computing.</li>
+                <li><strong>Professionalism:</strong> Graduates will demonstrate strong ethical values, teamwork, and
+                    leadership to contribute effectively to societal and industrial challenges in computer and
+                    communication engineering.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-POs">
+            <h3 id="beccepos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Engineering Knowledge:</strong> Apply knowledge of mathematics, science, fundamentals of
+                    computer and communication engineering to solve complex technical problems.</li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze complex engineering problems
+                    related to computing and communication systems using modern principles and tools.</li>
+                <li><strong>Design/Development of Solutions:</strong> Design, develop, and implement computer and
+                    communication systems or components to meet specified needs with safety, reliability, and societal
+                    considerations.</li>
+                <li><strong>Conduct Investigations:</strong> Utilize research-based knowledge and methodologies to
+                    conduct experiments, analyze data, and derive meaningful conclusions in the field of computer and
+                    communication engineering.</li>
+                <li><strong>Modern Tool Usage:</strong> Use appropriate software, hardware, and network tools to model,
+                    simulate, and implement computer and communication engineering solutions with awareness of their
+                    limitations.</li>
+                <li><strong>Engineer and Society:</strong> Evaluate the societal, health, safety, legal, and cultural
+                    impacts of computer and communication engineering solutions, guided by ethical reasoning.</li>
+                <li><strong>Environment and Sustainability:</strong> Assess the environmental impact of communication
+                    and computing technologies and advocate sustainable practices.</li>
+                <li><strong>Ethics:</strong> Apply professional ethics and commit to responsibilities in technical and
+                    social contexts.</li>
+                <li><strong>Individual and Team Work:</strong> Function effectively as an individual and as a member or
+                    leader in multidisciplinary teams.</li>
+                <li><strong>Communication:</strong> Communicate complex concepts and solutions effectively with peers,
+                    industry professionals, and society through reports, presentations, and documentation.</li>
+                <li><strong>Project Management and Finance:</strong> Demonstrate knowledge of engineering management
+                    principles to plan, lead, and manage projects in computer and communication engineering domains.
+                </li>
+                <li><strong>Lifelong Learning:</strong> Recognize the necessity of independent and lifelong learning to
+                    keep pace with technological advancements in computer and communication engineering.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-PSOs">
+            <h3 id="beccepsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Communication Systems Proficiency:</strong> Design, analyze, and implement efficient
+                    communication systems and networks for real-world applications.</li>
+                <li><strong>Computer Systems and Networking Expertise:</strong> Develop and manage secure and scalable
+                    computer networks, distributed systems, and software applications.</li>
+                <li><strong>Innovative and Ethical Solutions:</strong> Create innovative, sustainable, and ethical
+                    computer and communication engineering solutions addressing industrial and societal needs.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-CE-Titles">
+            <h2 id="mecs">M.E Communication Systems </h2>
+            <ul>
+                <li><a href="#mecssrtc"><i class="fas fa-graduation-cap"></i> Why M.E. CS in TechSignal @ SRTC</a></li>
+                <li><a href="#mecspeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives
+                        (PEOs)</a>
+                </li>
+                <li><a href="#mecspos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#mecspsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#mecscourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="mecspeos">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Advanced Career Preparation:</strong> Graduates will build successful careers or pursue
+                    research in modern communication systems, wireless networks, signal processing, and related fields
+                    in academia, industry, or entrepreneurship.</li>
+                <li><strong>Lifelong Learning:</strong> Graduates will engage in higher studies, research, and
+                    continuous skill development in emerging communication technologies and related domains.</li>
+                <li><strong>Professionalism:</strong> Graduates will exemplify strong ethical values, teamwork, and
+                    leadership to address societal and industrial challenges through communication engineering
+                    solutions.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-POs">
+            <h3 id="mecspos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Engineering Knowledge:</strong> Apply advanced mathematics, signal processing, electronics,
+                    and communication engineering principles to solve complex problems in communication systems.</li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze complex problems in
+                    communication engineering using theoretical and practical approaches.</li>
+                <li><strong>Design/Development of Solutions:</strong> Design, simulate, and implement communication
+                    system components and protocols that meet specified criteria including performance, safety, and
+                    societal considerations.</li>
+                <li><strong>Research and Investigation:</strong> Use research-based knowledge and experimental methods
+                    to analyze data and provide innovative solutions to communication challenges.</li>
+                <li><strong>Modern Tool Usage:</strong> Employ modern communication simulation tools and platforms
+                    effectively, with an understanding of their capabilities and limitations.</li>
+                <li><strong>Engineer and Society:</strong> Evaluate societal, health, safety, legal, and cultural
+                    impacts of communication technologies and act responsibly.</li>
+                <li><strong>Environment and Sustainability:</strong> Incorporate sustainable practices and assess
+                    environmental impacts in the design and implementation of communication systems.</li>
+                <li><strong>Ethics:</strong> Uphold ethical standards and professional responsibility in communication
+                    engineering practice.</li>
+                <li><strong>Teamwork and Leadership:</strong> Collaborate effectively in multidisciplinary teams and
+                    lead projects in communication system design and deployment.</li>
+                <li><strong>Communication:</strong> Articulate complex technical information clearly and effectively
+                    through reports, presentations, and research publications.</li>
+                <li><strong>Project Management and Finance:</strong> Apply management and financial principles to plan
+                    and execute communication engineering projects efficiently.</li>
+                <li><strong>Lifelong Learning:</strong> Recognize and commit to the need for continuous learning to keep
+                    pace with evolving communication technologies and industry trends.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-PSOs">
+            <h3 id="mecspsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Communication System Expertise:</strong> Design, analyze, and optimize advanced
+                    communication systems including wireless, optical, and satellite networks for real-world
+                    applications.</li>
+                <li><strong>Signal Processing and Network Analytics:</strong> Apply signal processing, coding
+                    techniques, and network analytics using modern tools to improve communication performance and
+                    reliability.</li>
+                <li><strong>Ethical and Sustainable Solutions:</strong> Develop communication technologies that address
+                    societal and environmental challenges with ethical considerations.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-lab-facilities">
+            <h3 id="labfacilities">Lab Facilities</h3>
+            <section>
+                <ul>
+                    <li>AI & ML Lab</li>
+                    <li>Deep Learning Lab</li>
+                </ul>
+                <p><strong>Shared With:</strong> Tech Sphere</p>
+            </section>
+        </div>
+
+        <div class="Departments-hod-message">
+            <h3 id="hod">HoD's Message</h3>
+            <h4>Welcome to the Department of AITech at Sri Renuga Technical Campus</h4>
+
+            <p>In today's rapidly evolving digital era, Artificial Intelligence is transforming every aspect of our
+                lives – from healthcare to automation, from business intelligence to smart cities. At AI World, we are
+                committed to nurturing the next generation of AI professionals, innovators, and researchers who can lead
+                this revolution with knowledge, integrity, and purpose.</p>
+
+            <p>Our department offers a dynamic curriculum designed to bridge theory and practice, blending core AI
+                concepts with the latest trends in Machine Learning, Deep Learning, Data Science, and Intelligent
+                Systems. With a team of highly qualified faculty, well-equipped labs, and industry collaborations, we
+                provide students with the skills and mindset to solve real-world challenges using cutting-edge
+                technology.</p>
+
+            <p>We also encourage innovation and interdisciplinary research, and we support our students through
+                internships, workshops, coding marathons, and AI-centric projects that sharpen both technical and
+                problem-solving skills.</p>
+
+            <p>As the Head of the Department, I invite passionate learners to join us on this exciting journey. Let us
+                together build a smarter future powered by AI.</p>
+
+            <p class="signature">Warm regards,<br>
+                Ms. Indira T<br>
+                Head of the Department<br>
+                AITech<br>
+                Sri Renuga Technical Campus</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

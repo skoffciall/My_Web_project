@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechApp</title>
+    <link rel="stylesheet" href="../Main page/style.css">
+    <link rel="stylesheet" href="Departments.css">
+    <script src="../Main page/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+    <div id="header"></div>
+    <div class="Departments-container">
+        <h2>TechApp</h2>
+        <div class="Departments-about-department">
+            <h3>About the Department</h3>
+            <p>Welcome to the Department of TechApp at Sri Renuga Technical Campus. Our department is at the forefront
+                of innovation, bridging the gap between theoretical concepts and practical software applications. We are
+                committed to shaping future-ready computer professionals who drive technological advancements in
+                software development, data management, and emerging IT domains.<br><br>
+
+                Through a blend of a strong academic foundation, modern computer laboratories, research-driven learning,
+                and industry collaborations, TechApp equips students with the knowledge and skills to thrive in areas
+                such as software engineering, database systems, cloud computing, mobile application development, and
+                AI-driven technologies.<br><br>
+            </p>
+            <i>Step into TechApp — where technology empowers creativity and innovation begins.</i>
+        </div>
+
+        <div class="Departments-titles">
+            <ul>
+                <li><a href="#TechAppsrtc"><i class="fas fa-graduation-cap"></i> Why TechApp @ SRTC</a></li>
+                <li><a href="#Vision"><i class="fas fa-eye"></i> Vision</a></li>
+                <li><a href="#Mission"><i class="fas fa-bullseye"></i> Mission</a></li>
+                <li><a href="#Benefits"><i class="fas fa-gift"></i> Benefits</a></li>
+                <li><a href="#Faculty Details"><i class="fas fa-users"></i> Faculty Details</a></li>
+
+                <li>
+                    <a><i class="fas fa-book-open"></i> Courses Under TechApp</a>
+                    <ul>
+                        <li>
+                            <a href="#mca"><i class="fas fa-microchip"></i> MBA-Master of Computer Application</a>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="#labfacilities"><i class="fas fa-flask"></i> Lab Facilities</a></li>
+                <li><a href="#hod"><i class="fas fa-user-tie"></i> HoD's Message</a></li>
+            </ul>
+        </div>
+        <div class="why-Departments-at-SRTC">
+            <h3 id="TechAppsrtc">Why MCA @ SRTC?</h3>
+            <ul>
+                <li>Led by expert faculty specializing in Software Development, Database Management, Cloud Computing,
+                    and Artificial Intelligence.</li>
+                <li>Features state-of-the-art computer labs equipped with modern programming tools, cloud platforms, and
+                    database systems.</li>
+                <li>Houses R&D centers with industry partnerships in Big Data Analytics, Mobile Application Development,
+                    and Cybersecurity.</li>
+                <li>Hosts dynamic clubs like Coding Club, Data Science Club, AI & ML Club, Cybersecurity Club, and
+                    Application Development Club that foster collaborative learning and innovation.</li>
+                <li>Offers exclusive coaching for competitive exams such as NIMCET, GATE (CS/IT), and other
+                    national-level computer science entrance tests.</li>
+                <li>Regularly organizes seminars, workshops, and guest lectures with leading IT professionals and
+                    academicians.</li>
+                <li>Promotes project-based learning through software development projects, industry internships, and
+                    real-world problem solving.</li>
+                <li>Provides internships and training through collaborations with IT companies, startups, and software
+                    service providers.</li>
+                <li>Encourages participation in national coding contests, hackathons, and innovation challenges with
+                    notable achievements.</li>
+                <li>Focuses on holistic development with opportunities in leadership, entrepreneurship, and professional
+                    skill enhancement.</li>
+            </ul>
+        </div>
+
+        <div class="Departments-vision">
+            <h3 id="Vision">Vision</h3>
+            <p>At SRTC MCA, we aspire to develop skilled computer professionals who excel in software engineering, data
+                management, and emerging technologies, and who lead with ethical values and innovative thinking in the
+                global IT industry.</p>
+        </div>
+
+        <div class="Departments-mission">
+            <h3 id="Mission">Mission</h3>
+            <ul>
+                <li>Creating a robust academic framework that equips students with comprehensive knowledge and skills in
+                    computer applications and software development.</li>
+                <li>Providing industry-integrated learning through Centres of Excellence in Cloud Computing, Artificial
+                    Intelligence, and Software Engineering.</li>
+                <li>Fostering creativity and critical thinking to enable students to address real-world IT challenges
+                    and build impactful careers or entrepreneurial ventures.</li>
+            </ul>
+        </div>
+
+        <div class="Departments-benifits">
+            <h3 id="Benefits">Benefits</h3>
+            <ol>
+                <li>Hands-on Learning through Live Software Development and IT Projects</li>
+                <li>Training in Programming, Database Management, Cloud Technologies, and AI/ML</li>
+                <li>Placement Opportunities in Top IT Firms, Software Companies, and Startups</li>
+                <li>Support for Careers in Software Development, Data Science, and IT Consulting</li>
+                <li>Pathways to Higher Studies at Premier Institutes and Global Universities</li>
+                <li>Direct Exposure to Innovation, Research, and Entrepreneurial Initiatives in Technology</li>
+            </ol>
+        </div>
+
+
+
+        <div class="Departments-faculty-table">
+            <h3 id="Faculty Details">Faculty Details</h3>
+            <div class="Departments-faculty-table-search-box">
+                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Search by any field...">
+            </div>
+            <table class="Departments-faculty-table" id="facultyTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
+                        <th>Expertise</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>Mr. Ilango K</td>
+                        <td>HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Database Management</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Ms. Shobana R</td>
+                        <td>Asst. HoD / Professor</td>
+                        <td>M.E</td>
+                        <td>Database Management</td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td>Mr. Purushothaman R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>FinTech Applications</td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td>Ms. Uma Maheswari M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>FinTech Applications</td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td>Mr. Anirudh R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Mobile App Development</td>
+                    </tr>
+                    <tr>
+                        <td>6.</td>
+                        <td>Ms. Anisha R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Mobile App Development</td>
+                    </tr>
+                    <tr>
+                        <td>7.</td>
+                        <td>Ms. Gomathi R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Game Development</td>
+                    </tr>
+                    <tr>
+                        <td>8.</td>
+                        <td>Ms. Zahara M</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>Game Development</td>
+                    </tr>
+                    <tr>
+                        <td>9.</td>
+                        <td>Mr. Bhuvanesh R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>ERP & Business Systems</td>
+                    </tr>
+                    <tr>
+                        <td>10.</td>
+                        <td>Mr. Durairaj R</td>
+                        <td>Asst. Professor</td>
+                        <td>M.E</td>
+                        <td>ERP & Business Systems</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <div class="Departments-CE-Titles">
+            <h2 id="mca">MBA-Master of Computer Application</h2>
+            <ul>
+                <li><a href="#mcasrtc"><i class="fas fa-graduation-cap"></i> Why MCA in TechApp @ SRTC</a></li>
+                <li><a href="#mcapeos"><i class="fas fa-graduation-cap"></i> Program Educational Objectives
+                        (PEOs)</a>
+                </li>
+                <li><a href="#mcapos"><i class="fas fa-chart-line"></i> Programme Outcomes (POs)</a></li>
+                <li><a href="#mcapsos"><i class="fas fa-bullseye"></i> Program Specific Outcomes (PSOs)</a></li>
+                <li><a href="#mcacourseoutcomes"><i class="fas fa-table"></i> Course Outcomes R2022</a></li>
+            </ul>
+        </div>
+        <div class="Departments-CE-PEOs">
+            <h3 id="mcapeos">Program Educational Objectives (PEOs)</h3>
+            <ol>
+                <li><strong>Career Success:</strong> Graduates will establish successful careers in software
+                    development, system analysis, data science, IT consulting, and related fields across industry,
+                    government, and academia.</li>
+                <li><strong>Lifelong Learning:</strong> Graduates will pursue advanced studies, certifications, and
+                    continuous professional development in emerging areas such as cloud computing, artificial
+                    intelligence, cybersecurity, and software engineering.</li>
+                <li><strong>Professionalism:</strong> Graduates will demonstrate strong ethical standards, teamwork, and
+                    leadership qualities to drive innovation and organizational success in a rapidly evolving technology
+                    landscape.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-POs">
+            <h3 id="mcapos">Programme Outcomes (POs)</h3>
+            <ol>
+                <li><strong>Computing Knowledge:</strong> Apply fundamental and advanced concepts of computer science,
+                    software engineering, and information technology to solve complex computing problems.</li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, and analyze software and system requirements
+                    using sound computing principles and analytical methods.</li>
+                <li><strong>Software Design and Development:</strong> Design, develop, test, and deploy efficient,
+                    scalable, and secure software systems to meet user requirements.</li>
+                <li><strong>Research and Innovation:</strong> Utilize research-based knowledge and contemporary tools to
+                    design experiments, analyze data, and implement innovative computing solutions.</li>
+                <li><strong>Modern Tool Usage:</strong> Employ appropriate programming languages, development
+                    frameworks, databases, and software tools effectively, with an understanding of their limitations.
+                </li>
+                <li><strong>Professional Ethics & Legal Issues:</strong> Understand and apply professional ethics,
+                    including legal and societal issues related to computing and information technology.</li>
+                <li><strong>Environment and Sustainability:</strong> Consider the environmental and societal impacts of
+                    computing solutions and promote sustainable practices in IT systems.</li>
+                <li><strong>Ethics:</strong> Uphold integrity and ethical conduct in all professional activities
+                    associated with computing and software development.</li>
+                <li><strong>Individual and Team Work:</strong> Work effectively as an individual or as a member/leader
+                    in multidisciplinary teams to develop quality software products.</li>
+                <li><strong>Communication:</strong> Communicate effectively with technical and non-technical
+                    stakeholders through documentation, presentations, and reports.</li>
+                <li><strong>Project and Financial Management:</strong> Apply principles of project management and
+                    resource planning to manage software development projects efficiently.</li>
+                <li><strong>Lifelong Learning:</strong> Recognize the need for, and engage in, continual learning to
+                    keep pace with evolving computing technologies and industry trends.</li>
+            </ol>
+        </div>
+        <div class="Departments-CE-PSOs">
+            <h3 id="mcapsos">Program Specific Outcomes (PSOs)</h3>
+            <ol>
+                <li><strong>Software Engineering Excellence:</strong> Design, develop, and maintain robust software
+                    applications using best practices, methodologies, and modern tools.</li>
+                <li><strong>Data Analytics and Computing:</strong> Analyze and interpret data by applying contemporary
+                    data science, machine learning, and database management techniques to support data-driven
+                    decision-making.</li>
+                <li><strong>IT Solutions for Business and Society:</strong> Develop innovative IT solutions that address
+                    business needs and societal challenges thoughtfully, ethically, and sustainably.</li>
+            </ol>
+        </div>
+
+        <div class="Departments-lab-facilities">
+            <h3 id="labfacilities">Lab Facilities</h3>
+            <section>
+                <ul>
+                    <li>AI & ML Lab</li>
+                    <li>Deep Learning Lab</li>
+                </ul>
+                <p><strong>Shared With:</strong> Tech Sphere</p>
+            </section>
+        </div>
+
+        <div class="Departments-hod-message">
+            <h3 id="hod">HoD's Message</h3>
+            <h4>Welcome to the Department of AITech at Sri Renuga Technical Campus</h4>
+
+            <p>In today's rapidly evolving digital era, Artificial Intelligence is transforming every aspect of our
+                lives – from healthcare to automation, from business intelligence to smart cities. At AI World, we are
+                committed to nurturing the next generation of AI professionals, innovators, and researchers who can lead
+                this revolution with knowledge, integrity, and purpose.</p>
+
+            <p>Our department offers a dynamic curriculum designed to bridge theory and practice, blending core AI
+                concepts with the latest trends in Machine Learning, Deep Learning, Data Science, and Intelligent
+                Systems. With a team of highly qualified faculty, well-equipped labs, and industry collaborations, we
+                provide students with the skills and mindset to solve real-world challenges using cutting-edge
+                technology.</p>
+
+            <p>We also encourage innovation and interdisciplinary research, and we support our students through
+                internships, workshops, coding marathons, and AI-centric projects that sharpen both technical and
+                problem-solving skills.</p>
+
+            <p>As the Head of the Department, I invite passionate learners to join us on this exciting journey. Let us
+                together build a smarter future powered by AI.</p>
+
+            <p class="signature">Warm regards,<br>
+                Ms. Indira T<br>
+                Head of the Department<br>
+                AITech<br>
+                Sri Renuga Technical Campus</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

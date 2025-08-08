@@ -1,0 +1,148 @@
+
+.Departments-container {
+    width: 100%;
+    max-width: auto;
+    margin-bottom: 20px;
+    padding-left: 140px;
+    padding-right: 140px;
+    box-sizing: border-box;
+    gap: 20px;
+    justify-content: center;
+}
+
+.Departments-container h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 60px;
+    color: #ffffff;
+    text-align: center;
+    background-color: #17a2b8;
+    border-radius: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.Departments-about-department {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding-bottom: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 15px;
+}
+
+.Departments-about-department h3 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Departments-about-department p {
+    font-size: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.Departments-about-department i {
+    font-size: 20px;
+    padding-left: 260px;
+    padding-right: 40px;
+}
+
+.Departments-titles,
+.Departments-CE-Titles {
+    padding: 20px;
+    background-color: transparent;
+}
+
+.Departments-titles ul,
+.Departments-CE-Titles ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.Departments-titles li,
+.Departments-CE-Titles li {
+    margin-bottom: 4px;
+}
+
+.Departments-titles a,
+.Departments-CE-Titles a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #222;
+    padding: 10px 16px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.Departments-titles a i,
+.Departments-CE-Titles a i {
+    color: #007acc;
+    min-width: 20px;
+}
+
+.Departments-titles a:hover,
+.Departments-CE-Titles a:hover {
+    background: #eaf6ff;
+    transform: translateX(4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.07);
+    color: #007acc;
+}
+
+.Departments-titles ul ul,
+.Departments-CE-Titles ul ul {
+    margin-left: 60px;
+    margin-top: 2px;
+}
+
+.why-Departments-at-SRTC,
+.Departments-vision,
+.Departments-mission,
+.Departments-benifits {
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 18px;
+    padding-bottom: 40px;
+}
+
+.why-Departments-at-SRTC h3,
+.Departments-vision h3,
+.Departments-mission h3,
+.Departments-benifits h3 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Departments-CE-Titles h2 {
+    font-size: 30px;
+    background-color: #007bff;
+    color: white;
+}
+
+.Departments-CE-PEOs,
+.Departments-CE-POs,
+.Departments-CE-PSOs {
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 18px;
+    padding-bottom: 40px;
+}
+
+.Departments-CE-PEOs h3,
+.Departments-CE-POs h3,
+.Departments-CE-PSOs h3 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
